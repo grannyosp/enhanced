@@ -1,0 +1,703 @@
+/* Reworked Main Menu UI Toolkit Stylesheet - 1920x1080 reference layout (All White Text) */
+
+.menu-root {
+    -unity-font-definition: url("project://database/Assets/Font/UIToolkit/RiccioneFontAsset.asset");
+    color: rgb(255, 255, 255);
+    --unity-colors-default-text: rgb(255, 255, 255);
+    --unity-colors-default-text-hover: rgb(255, 255, 255);
+    --unity-colors-label-text: rgb(255, 255, 255);
+    --unity-colors-label-text-focus: rgb(255, 255, 255);
+    --unity-colors-button-text: rgb(255, 255, 255);
+    --unity-colors-input_field-text: rgb(255, 255, 255);
+    --unity-text-color: rgb(255, 255, 255);
+}
+
+.menu-root Label,
+.menu-root Button,
+.menu-root .unity-text-element,
+.menu-root .unity-label,
+.menu-root .unity-button,
+.menu-root .unity-button:hover,
+.menu-root .unity-button:focus,
+.menu-root .unity-button:active,
+.menu-root .unity-toggle__label,
+.menu-root .unity-toggle__text,
+.menu-root .unity-base-field__label,
+.menu-root .unity-text-field__label,
+.menu-root .unity-text-element--inner-input-field-component,
+.menu-root .unity-text-element--inner-input-field-component:focus,
+.menu-root .unity-toggle:hover > .unity-toggle__label,
+.menu-root .unity-toggle:focus > .unity-toggle__label,
+.menu-root .unity-toggle:hover .unity-toggle__text,
+.menu-root .unity-toggle:focus .unity-toggle__text,
+.menu-root .unity-base-field:hover > .unity-base-field__label,
+.menu-root .unity-base-field:focus > .unity-base-field__label {
+    color: rgb(255, 255, 255);
+}
+
+.menu-layer {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.menu-backdrop {
+    background-color: rgba(0, 0, 0, 0.52);
+}
+
+/* Logo */
+.logo-container {
+    position: absolute;
+    left: 50%;
+    top: 52px;
+    width: 920px;
+    height: 540px;
+    margin-left: -460px;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-tree {
+    position: absolute;
+    width: 390px;
+    height: 560px;
+    display: none;
+    -unity-background-image-tint-color: rgb(255, 0, 0);
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.logo-title {
+    position: absolute;
+    width: 820px;
+    height: 360px;
+    background-image: url("project://database/Assets/Sprite/GrannyText.asset");
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.logo-evolved {
+    position: absolute;
+    bottom: 24px;
+    font-size: 68px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+}
+
+/* FirstPart */
+.play-btn {
+    position: absolute;
+    left: 50%;
+    bottom: 84px;
+    width: 240px;
+    height: 100px;
+    margin-left: -310px;
+    -unity-font-definition: url("project://database/Assets/Font/UIToolkit/RiccioneFontAsset.asset");
+    font-size: 64px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    padding: 0;
+    transition-duration: 0.12s;
+    transition-property: scale;
+}
+
+.play-btn:hover { scale: 1.07 1.07; color: rgb(255, 255, 255); background-color: rgba(0, 0, 0, 0); }
+.play-btn:active { scale: 0.97 0.97; color: rgb(255, 255, 255); background-color: rgba(0, 0, 0, 0); }
+
+.quit-btn {
+    position: absolute;
+    left: 50%;
+    bottom: 84px;
+    width: 240px;
+    height: 100px;
+    margin-left: 70px;
+    -unity-font-definition: url("project://database/Assets/Font/UIToolkit/RiccioneFontAsset.asset");
+    font-size: 64px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.9);
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    margin-top: 0;
+    margin-right: 0;
+    margin-bottom: 0;
+    padding: 0;
+    transition-duration: 0.12s;
+    transition-property: scale;
+}
+
+.quit-btn:hover { scale: 1.07 1.07; color: rgb(255, 255, 255); background-color: rgba(0, 0, 0, 0); }
+.quit-btn:active { scale: 0.97 0.97; color: rgb(255, 255, 255); background-color: rgba(0, 0, 0, 0); }
+
+.shop-btn {
+    position: absolute;
+    left: 60px;
+    bottom: 230px;
+    width: 240px;
+    height: 76px;
+    font-size: 36px;
+}
+
+.achievements-btn {
+    position: absolute;
+    left: 60px;
+    bottom: 58px;
+    width: 360px;
+    height: 76px;
+    font-size: 34px;
+}
+
+.version-label {
+    position: absolute;
+    left: 28px;
+    top: 24px;
+    font-size: 26px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+}
+
+.gj-avatar-btn {
+    position: absolute;
+    right: 34px;
+    bottom: 28px;
+    width: 112px;
+    height: 112px;
+    background-image: url("project://database/Assets/Sprite/GJAPIDefaultAvatar.asset");
+    -unity-background-scale-mode: scale-to-fit;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    transition-duration: 0.12s;
+    transition-property: scale;
+}
+
+.gj-avatar-btn:hover { scale: 1.06 1.06; }
+
+.gj-name-label {
+    position: absolute;
+    right: 34px;
+    bottom: 146px;
+    font-size: 28px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-right;
+}
+
+/* SecondPart - Options */
+.header-title {
+    position: absolute;
+    top: 32px;
+    left: 0;
+    right: 0;
+    font-size: 62px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+}
+
+.section-header-general {
+    position: absolute;
+    left: 88px;
+    top: 110px;
+    font-size: 52px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+}
+
+.section-header-unlockables {
+    position: absolute;
+    left: 88px;
+    top: 525px;
+    font-size: 46px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+}
+
+.unlockables-info {
+    position: absolute;
+    left: 365px;
+    top: 526px;
+    width: 355px;
+    font-size: 18px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+    white-space: normal;
+}
+
+.nothing-unlocked-label {
+    position: absolute;
+    left: 88px;
+    top: 670px;
+    width: 580px;
+    font-size: 26px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+    white-space: normal;
+}
+
+.warn-icon {
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    margin-left: 6px;
+    margin-bottom: 6px;
+}
+
+.divider-vertical {
+    position: absolute;
+    left: 745px;
+    top: 120px;
+    width: 4px;
+    height: 820px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.divider-horizontal-left {
+    position: absolute;
+    left: 72px;
+    top: 495px;
+    width: 648px;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.options-general-grid {
+    position: absolute;
+    left: 72px;
+    top: 225px;
+    width: 648px;
+    height: 245px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: flex-start;
+}
+
+.options-unlockables-grid {
+    position: absolute;
+    left: 72px;
+    top: 590px;
+    width: 648px;
+    height: 215px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: flex-start;
+}
+
+.options-cell-4 {
+    width: 162px;
+    margin-bottom: 24px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.options-cell-3 {
+    width: 216px;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.options-cell-wrap {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.options-cell-toggle {
+    flex-shrink: 1;
+    max-width: 100%;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.options-cell-toggle .unity-toggle__label,
+.options-cell-toggle .unity-toggle__text,
+.options-cell-toggle .unity-base-field__label,
+.options-cell-toggle:hover .unity-toggle__label,
+.options-cell-toggle:focus .unity-toggle__label,
+.options-cell-toggle:hover .unity-base-field__label,
+.options-cell-toggle:focus .unity-base-field__label {
+    font-size: 21px;
+    min-width: 0;
+    white-space: normal;
+    -unity-text-align: lower-center;
+    margin-bottom: 6px;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+.divider-horizontal {
+    position: absolute;
+    left: 160px;
+    right: 160px;
+    top: 660px;
+    height: 4px;
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.visuals-btn {
+    position: absolute;
+    left: 820px;
+    top: 470px;
+    width: 260px;
+    height: 76px;
+    font-size: 36px;
+}
+
+.continue-btn {
+    position: absolute;
+    right: 78px;
+    bottom: 52px;
+    width: 235px;
+    height: 92px;
+    background-image: url("project://database/Assets/Sprite/Continue.asset");
+    -unity-background-scale-mode: scale-to-fit;
+    background-color: rgba(0, 0, 0, 0);
+    border-width: 0;
+    transition-duration: 0.1s;
+    transition-property: scale;
+}
+
+.continue-btn:hover { scale: 1.06 1.06; }
+.continue-btn:active { scale: 0.97 0.97; }
+
+.difficulty-box {
+    position: absolute;
+    right: 80px;
+    top: 235px;
+    width: 495px;
+    height: 280px;
+    background-image: url("project://database/Assets/Sprite/DiffBox.asset");
+    -unity-background-scale-mode: stretch-to-fill;
+    padding: 36px 40px;
+}
+
+.diff-box-title {
+    font-size: 28px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 14px;
+    -unity-text-align: upper-left;
+}
+
+.diff-box-desc {
+    font-size: 22px;
+    color: rgb(255, 255, 255);
+    white-space: normal;
+    -unity-text-align: upper-left;
+}
+
+.slider-block {
+    position: absolute;
+    align-items: center;
+}
+
+.slider-caption {
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 10px;
+    -unity-text-align: middle-center;
+}
+
+.hover-tooltip-box {
+    position: absolute;
+    left: 50%;
+    bottom: 42px;
+    width: 960px;
+    margin-left: -480px;
+    font-size: 24px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-center;
+    white-space: normal;
+    background-color: rgba(0, 0, 0, 0.78);
+    border-color: rgba(255, 255, 255, 0.35);
+    border-width: 1px;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.seed-box {
+    position: absolute;
+    right: 95px;
+    top: 560px;
+    width: 460px;
+    align-items: center;
+}
+
+.seed-input {
+    width: 300px;
+    height: 46px;
+    font-size: 24px;
+    margin-top: 8px;
+    margin-bottom: 10px;
+}
+
+.seed-input .unity-text-field__input,
+.seed-input:hover .unity-text-field__input,
+.seed-input:focus .unity-text-field__input {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: rgb(255, 255, 255);
+    border-color: rgba(255, 255, 255, 0.65);
+    border-width: 1px;
+    border-radius: 4px;
+    -unity-text-align: middle-center;
+}
+
+.seed-input .unity-text-element--inner-input-field-component,
+.seed-input:hover .unity-text-element--inner-input-field-component,
+.seed-input:focus .unity-text-element--inner-input-field-component {
+    background-color: rgba(0, 0, 0, 0);
+    color: rgb(255, 255, 255);
+    border-width: 0;
+    -unity-text-align: middle-center;
+}
+
+.seed-input .unity-text-field__label,
+.seed-input .unity-base-field__label {
+    color: rgb(255, 255, 255);
+    min-width: 130px;
+}
+
+/* Shop & Achievements */
+.arrow-btn,
+.arrow-btn:hover,
+.arrow-btn:focus,
+.arrow-btn:active {
+    width: 82px;
+    height: 82px;
+    background-color: rgba(15, 15, 15, 0.82);
+    color: rgb(255, 255, 255);
+    border-color: rgb(255, 255, 255);
+    border-width: 2px;
+    border-radius: 6px;
+    font-size: 52px;
+    -unity-text-align: middle-center;
+    transition-duration: 0.1s;
+    transition-property: scale, background-color;
+}
+
+.arrow-btn:hover {
+    scale: 1.07 1.07;
+    background-color: rgba(45, 45, 45, 0.92);
+}
+
+.shop-grid {
+    position: absolute;
+    left: 190px;
+    right: 190px;
+    top: 230px;
+    height: 560px;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.shop-card {
+    width: 340px;
+    height: 470px;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+.shop-card-art {
+    width: 300px;
+    height: 300px;
+    -unity-background-scale-mode: scale-to-fit;
+    align-items: center;
+    justify-content: center;
+}
+
+.shop-card-frame {
+    width: 300px;
+    height: 300px;
+    background-image: url("project://database/Assets/Sprite/Shop_Item.asset");
+    -unity-background-scale-mode: stretch-to-fill;
+}
+
+.shop-purchased-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.83);
+    align-items: center;
+    justify-content: center;
+}
+
+.shop-purchased-text {
+    color: rgb(255, 255, 255);
+    font-size: 46px;
+    -unity-text-align: middle-center;
+}
+
+.pro-backdrop {
+    background-color: rgba(0, 0, 0, 0.28);
+}
+
+.pro-header-title {
+    position: absolute;
+    left: 112px;
+    top: 44px;
+    font-size: 62px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-left;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.pro-notice {
+    position: absolute;
+    left: 620px;
+    right: 260px;
+    top: 60px;
+    font-size: 21px;
+    color: rgba(255, 255, 255, 0.88);
+    -unity-text-align: middle-center;
+    white-space: normal;
+}
+
+.pro-counter {
+    position: absolute;
+    right: 110px;
+    top: 46px;
+    font-size: 46px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: middle-right;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.pro-back-btn {
+    position: absolute;
+    left: 112px;
+    bottom: 108px;
+    width: 260px;
+    height: 78px;
+    font-size: 38px;
+}
+
+.ach-grid {
+    position: absolute;
+    left: 150px;
+    right: 120px;
+    top: 155px;
+    bottom: 58px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-content: flex-start;
+    overflow: hidden;
+}
+
+.ach-card {
+    width: 32.5%;
+    height: 24.5%;
+    flex-direction: row;
+    align-items: center;
+    padding-right: 24px;
+    margin: 0;
+}
+
+.ach-card-spacer {
+    width: 32.5%;
+    height: 24.5%;
+    margin: 0;
+}
+
+.ach-icon {
+    width: 152px;
+    height: 152px;
+    min-width: 152px;
+    min-height: 152px;
+    margin-right: 20px;
+    flex-shrink: 0;
+    -unity-background-scale-mode: scale-to-fit;
+    -unity-background-image-tint-color: rgb(255, 0, 0);
+}
+
+.ach-icon-unlocked {
+    -unity-background-image-tint-color: rgb(0, 255, 0);
+}
+
+.ach-text-col {
+    flex-shrink: 1;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.ach-title {
+    font-size: 26px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: upper-left;
+    white-space: normal;
+    border-bottom-width: 2px;
+    border-bottom-color: rgb(255, 255, 255);
+    padding-bottom: 1px;
+    margin-bottom: 6px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+.ach-desc {
+    font-size: 21px;
+    color: rgb(255, 255, 255);
+    -unity-text-align: upper-left;
+    white-space: normal;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.9);
+}
+
+/* GameJolt Modal */
+.gj-modal-backdrop {
+    background-color: rgba(0, 0, 0, 0.72);
+    align-items: center;
+    justify-content: center;
+}
+
+.gj-modal-card {
+    width: 560px;
+    background-color: rgb(24, 24, 24);
+    border-color: rgba(255, 255, 255, 0.35);
+    border-width: 1px;
+    padding: 28px;
+    border-radius: 8px;
+    align-items: stretch;
+}
+
+.gj-inline-toggle .unity-toggle__label,
+.gj-inline-toggle .unity-base-field__label {
+    color: rgb(255, 255, 255);
+    font-size: 22px;
+}
+
+.gj-inline-toggle > .unity-toggle__input {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: 24px;
+    justify-content: center;
+    align-items: center;
+}
+
+.gj-inline-toggle .unity-toggle__checkmark {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    flex-shrink: 0;
+    background-color: rgb(255, 255, 255);
+    -unity-background-image-tint-color: rgb(0, 0, 0);
+}
+
+.black-fade-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgb(0, 0, 0);
+}

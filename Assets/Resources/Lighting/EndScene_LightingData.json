@@ -1,0 +1,1184 @@
+{
+  "sceneGuid": "0dcefa31dab593849a4406f447ad239f",
+  "scenePath": "Assets/Scenes/EndScene.unity",
+  "sourceVersion": "6000.6.0f1",
+  "lightmapsMode": 1,
+  "ambientProbeSH": [
+    0.005537310615181923,
+    -0.00040514516877010465,
+    0.0016528090927749872,
+    -0.0046956525184214115,
+    0.0012930132215842605,
+    -0.0007454564329236746,
+    -0.00019668941968120635,
+    -0.0020583479199558496,
+    0.001375470426864922,
+    0.004651652183383703,
+    -0.0002851184690371156,
+    0.001154049183242023,
+    -0.0034204397816210985,
+    0.0010134550975635648,
+    -0.0005843215622007847,
+    -0.0001875509915407747,
+    -0.0015010092174634337,
+    0.0008327833493240178,
+    0.002905536675825715,
+    0.00010697597463149577,
+    0.00043581525096669793,
+    -0.0016235592775046825,
+    0.0004787827201653272,
+    -0.0003622325893957168,
+    -0.00013836903963238,
+    -0.0006020812434144318,
+    0.0001710559445200488
+  ],
+  "lightmaps": [
+    {
+      "colorGuid": "3901c02295bc65d4e98cfe4b818744da",
+      "colorPath": "Assets/Scenes/EndScene/LMGroup_Granny1_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "ba19e5fe14efa36488646688f9689585",
+      "colorPath": "Assets/Scenes/EndScene/EndScene_LM0_final.texture2D",
+      "dirGuid": "2c1adbda14aafa14d8f5ad559e583188",
+      "dirPath": "Assets/Scenes/EndScene/EndScene_LM0_dir.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "d405d07fda575864fb9dc27dfae15deb",
+      "colorPath": "Assets/Scenes/EndScene/EndScene_LMA1_final.texture2D",
+      "dirGuid": "c0769a47f684420438e56b131dc94d79",
+      "dirPath": "Assets/Scenes/EndScene/EndScene_LMA1_dir.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    }
+  ],
+  "renderers": [
+    {
+      "index": 0,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011033566668629646,
+        0.010796993039548397,
+        0.4899049401283264,
+        0.8126920461654663
+      ],
+      "targetObject": "469",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (7)/objCylinder01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 1,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.07608872652053833,
+        0.07606836408376694,
+        0.3572189211845398,
+        0.679984450340271
+      ],
+      "targetObject": "470",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (7)/objPlane03",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 2,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.07608871906995773,
+        0.07606835663318634,
+        0.3679156005382538,
+        0.9108937382698059
+      ],
+      "targetObject": "471",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (1)/objPlane03",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 3,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011033572256565094,
+        0.010796998627483845,
+        0.49056026339530945,
+        0.5817510485649109
+      ],
+      "targetObject": "472",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (1)/objCylinder01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 4,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011033561080694199,
+        0.010796988382935524,
+        0.0006894402904435992,
+        0.9899910092353821
+      ],
+      "targetObject": "473",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (2)/objCylinder01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 5,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.07608871906995773,
+        0.07606835663318634,
+        0.3679156005382538,
+        0.8357121348381042
+      ],
+      "targetObject": "474",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (2)/objPlane03",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 6,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011033561080694199,
+        0.010796988382935524,
+        0.0255169365555048,
+        0.9899910092353821
+      ],
+      "targetObject": "475",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (5)/objCylinder01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 7,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.07608871906995773,
+        0.07606835663318634,
+        0.8475093245506287,
+        0.0004353980766609311
+      ],
+      "targetObject": "476",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (5)/objPlane03",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 8,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011033561080694199,
+        0.010796988382935524,
+        0.013103188015520573,
+        0.9899910092353821
+      ],
+      "targetObject": "477",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4/objCylinder01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 9,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.07608871906995773,
+        0.07606835663318634,
+        0.3572189211845398,
+        0.7551661133766174
+      ],
+      "targetObject": "479",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (3)/objPlane03",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 10,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011033561080694199,
+        0.010796988382935524,
+        0.4899049401283264,
+        0.8233914375305176
+      ],
+      "targetObject": "480",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (3)/objCylinder01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 11,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.07608871906995773,
+        0.07606835663318634,
+        0.9237176179885864,
+        0.0004353980766609311
+      ],
+      "targetObject": "481",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (6)/objPlane03",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 12,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011033551767468452,
+        0.010796978138387203,
+        0.0379306823015213,
+        0.9899910092353821
+      ],
+      "targetObject": "482",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/All trees/Tree4 (6)/objCylinder01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 13,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.0827421247959137,
+        0.08274215459823608,
+        0.3571929335594177,
+        0.5962291955947876
+      ],
+      "targetObject": "483",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/RustyCarPresent/RustyCar",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.4115568,
+        0.4916783,
+        0.23430112
+      ]
+    },
+    {
+      "index": 14,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.0387694388628006,
+        0.03876980394124985,
+        0.4504649043083191,
+        0.5549272298812866
+      ],
+      "targetObject": "484",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/RustyCarPresent/CarInterior",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0002819812,
+        0.6968668,
+        0.081104465
+      ]
+    },
+    {
+      "index": 15,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.028859565034508705,
+        0.028942087665200233,
+        0.44430840015411377,
+        0.9392784237861633
+      ],
+      "targetObject": "485",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/RustyCarPresent/CarT",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0024586618,
+        0.9813452,
+        -0.75514835
+      ]
+    },
+    {
+      "index": 16,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.04264811426401138,
+        0.04265082627534866,
+        0.4335578978061676,
+        0.6801149249076843
+      ],
+      "targetObject": "486",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/RustyCarPresent/CarFloor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0002819812,
+        0.6968668,
+        0.081104465
+      ]
+    },
+    {
+      "index": 17,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.01677921786904335,
+        0.016738424077630043,
+        0.4774063229560852,
+        0.7036925554275513
+      ],
+      "targetObject": "487",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/RustyCarPresent/CarTrunk",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0024586618,
+        0.98786575,
+        1.5328361
+      ]
+    },
+    {
+      "index": 18,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.011547042056918144,
+        0.011540532112121582,
+        0.4905582666397095,
+        0.5550335645675659
+      ],
+      "targetObject": "488",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/RustyCarPresent/Bumper",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.4115568,
+        0.4916783,
+        0.23430112
+      ]
+    },
+    {
+      "index": 19,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.03252958133816719,
+        0.032518383115530014,
+        0.2332044094800949,
+        0.9482543468475342
+      ],
+      "targetObject": "489",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Front/Door",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        1.7799999,
+        0.25938165,
+        20.337486
+      ]
+    },
+    {
+      "index": 20,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.018301522359251976,
+        0.018535733222961426,
+        0.44669103622436523,
+        0.775139331817627
+      ],
+      "targetObject": "491",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Front/D_1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.1936674,
+        28.184809,
+        59.021492
+      ]
+    },
+    {
+      "index": 21,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.4392765164375305,
+        0.43869298696517944,
+        0.5023321509361267,
+        0.3245931565761566
+      ],
+      "targetObject": "492",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/House/FloorPL1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.055572953,
+        -0.13441817,
+        -0.9741741
+      ]
+    },
+    {
+      "index": 22,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.19713054597377777,
+        0.1967444270849228,
+        -3.750107862288132e-05,
+        0.8352406620979309
+      ],
+      "targetObject": "493",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/House/Walls",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.6636469,
+        28.98429,
+        66.33446
+      ]
+    },
+    {
+      "index": 23,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.09258797764778137,
+        0.09257842600345612,
+        0.3575161397457123,
+        0.5040481686592102
+      ],
+      "targetObject": "494",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Front/DoorFrames",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.7185632,
+        12.314292,
+        64.50416
+      ]
+    },
+    {
+      "index": 24,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.03609795123338699,
+        0.03514981269836426,
+        0.2666480839252472,
+        0.9775177836418152
+      ],
+      "targetObject": "495",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Front/HideLockerDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -14.229769,
+        0.2748923,
+        25.391003
+      ]
+    },
+    {
+      "index": 25,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.06088218465447426,
+        0.06087297201156616,
+        0.44100603461265564,
+        0.5963146686553955
+      ],
+      "targetObject": "496",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Front/HideLocker",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -16.845308,
+        2.9981427,
+        22.674244
+      ]
+    },
+    {
+      "index": 26,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.5057711601257324,
+        0.5057712197303772,
+        -0.0012431286741048098,
+        -0.0012431287905201316
+      ],
+      "targetObject": "497",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Ground",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.11211212,
+        -0.089330405,
+        99.70024
+      ]
+    },
+    {
+      "index": 27,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.34823647141456604,
+        0.3481532037258148,
+        0.5026878118515015,
+        -0.0006274334737099707
+      ],
+      "targetObject": "498",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/House/FloorPL2",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.5783534,
+        29.186712,
+        -0.9120289
+      ]
+    },
+    {
+      "index": 28,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.17433272302150726,
+        0.1735217273235321,
+        0.19431538879871368,
+        0.8360092639923096
+      ],
+      "targetObject": "499",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/House/HouseWallsPL1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.055572882,
+        -0.021108765,
+        0.05027697
+      ]
+    },
+    {
+      "index": 29,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.019123561680316925,
+        0.019361913204193115,
+        0.43364977836608887,
+        0.8147587180137634
+      ],
+      "targetObject": "500",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Grass_01 (1)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        4.68,
+        -0.38305554,
+        -0.9481487
+      ]
+    },
+    {
+      "index": 30,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.02324787713587284,
+        0.02348622865974903,
+        0.4826488792896271,
+        0.8359174728393555
+      ],
+      "targetObject": "501",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Grass_01 (3)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        4.0,
+        -0.38305554,
+        2.96
+      ]
+    },
+    {
+      "index": 31,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.028217170387506485,
+        0.028205659240484238,
+        0.43361425399780273,
+        0.7239990830421448
+      ],
+      "targetObject": "502",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Bush_01 (3)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        9.57,
+        -0.373,
+        2.54
+      ]
+    },
+    {
+      "index": 32,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.019123563542962074,
+        0.019361918792128563,
+        0.48182666301727295,
+        0.6580270528793335
+      ],
+      "targetObject": "503",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Grass_01 (4)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -7.34,
+        -0.38305554,
+        -0.37
+      ]
+    },
+    {
+      "index": 33,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.028217168524861336,
+        0.02820565737783909,
+        0.462909996509552,
+        0.7239990830421448
+      ],
+      "targetObject": "504",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Bush_01 (4)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -10.21,
+        -0.364,
+        2.44
+      ]
+    },
+    {
+      "index": 34,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.0190313458442688,
+        0.019019830971956253,
+        0.46159130334854126,
+        0.6580284237861633
+      ],
+      "targetObject": "505",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Bush_01 (2)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        11.48,
+        -0.365,
+        8.74
+      ]
+    },
+    {
+      "index": 35,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.019123559817671776,
+        0.019361913204193115,
+        0.4513348937034607,
+        0.8147587180137634
+      ],
+      "targetObject": "506",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Grass_01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -2.727456,
+        -0.38305554,
+        -0.9481487
+      ]
+    },
+    {
+      "index": 36,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.01233805250376463,
+        0.012576405890285969,
+        0.49055516719818115,
+        0.5679045915603638
+      ],
+      "targetObject": "507",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Grass_01 (2)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -4.72,
+        -0.38305554,
+        -0.08
+      ]
+    },
+    {
+      "index": 37,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.019219955429434776,
+        0.01920844241976738,
+        0.44116878509521484,
+        0.6580276489257812
+      ],
+      "targetObject": "508",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Bush_01 (1)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -8.43,
+        -0.367,
+        5.18
+      ]
+    },
+    {
+      "index": 38,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.02821715921163559,
+        0.028205646201968193,
+        0.4732104539871216,
+        0.7553530335426331
+      ],
+      "targetObject": "509",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Bush_01 (5)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.74,
+        -0.368,
+        7.724
+      ]
+    },
+    {
+      "index": 39,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.022501500323414803,
+        0.022489985451102257,
+        0.47738397121429443,
+        0.6801937222480774
+      ],
+      "targetObject": "510",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Bush_01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        2.44,
+        -0.369,
+        0.62420654
+      ]
+    },
+    {
+      "index": 40,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.025028539821505547,
+        0.025266891345381737,
+        0.472460001707077,
+        0.9392927289009094
+      ],
+      "targetObject": "511",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Plants/Grass_01 (5)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.78,
+        -0.38305554,
+        1.06
+      ]
+    },
+    {
+      "index": 41,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.006491706240922213,
+        0.006447766441851854,
+        0.4955824613571167,
+        0.7037327885627747
+      ],
+      "targetObject": "518",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/EnemyPresence/GrannyParent/GrannyTest6/SlendrinaMom/Bip01 Pelvis/Bip01 Spine/Bip01 Spine1/Bip01 Spine2/Bip01 Spine3/Bip01 Neck/Bip01 R Clavicle/Bip01 R UpperArm/Bip01 R Forearm/Bip01 R Hand/BatBloody",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -12.69,
+        3.16,
+        0.3
+      ]
+    },
+    {
+      "index": 42,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.05901648476719856,
+        0.05985019728541374,
+        0.44324079155921936,
+        0.8348122239112854
+      ],
+      "targetObject": "523",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Door",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.19,
+        0.42517424,
+        62.01
+      ]
+    },
+    {
+      "index": 43,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        1.0008310079574585,
+        0.9993372559547424,
+        0.28319162130355835,
+        -0.18232819437980652
+      ],
+      "targetObject": "524",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/WindowEndScene",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        50.23276,
+        16.893715,
+        67.49999
+      ]
+    },
+    {
+      "index": 44,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.03786305710673332,
+        0.037851497530937195,
+        0.19416749477386475,
+        0.9482335448265076
+      ],
+      "targetObject": "525",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/HelicopterEndScene/Helicopter_HUEY/RotorSystem/Rotor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 45,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.08597855269908905,
+        0.08307814598083496,
+        0.26645323634147644,
+        0.9480568766593933
+      ],
+      "targetObject": "526",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/HelicopterEndScene/Helicopter_HUEY/RotorSystem/Rotor/Rotor_Fixed",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.055826373,
+        1.1174334,
+        0.9178451
+      ]
+    },
+    {
+      "index": 46,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.35757553577423096,
+        0.35746529698371887,
+        -0.0006642394000664353,
+        0.5026518106460571
+      ],
+      "targetObject": "528",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Attic/FloorAttic",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.3330097,
+        59.069603,
+        -0.23277092
+      ]
+    },
+    {
+      "index": 47,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.05038564279675484,
+        0.05038530379533768,
+        0.450419545173645,
+        0.5038512945175171
+      ],
+      "targetObject": "529",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Attic/LabyrinthDoorFrames",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -74.85649,
+        71.14279,
+        7.8438206
+      ]
+    },
+    {
+      "index": 48,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.30778294801712036,
+        0.3077842593193054,
+        0.5028457641601562,
+        0.6373764872550964
+      ],
+      "targetObject": "530",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Attic/Labyrinth_Walls",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -13.255647,
+        71.88477,
+        -53.04423
+      ]
+    },
+    {
+      "index": 49,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.02913268469274044,
+        0.026173653081059456,
+        0.050273723900318146,
+        0.9899309277534485
+      ],
+      "targetObject": "531",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Attic/Attic_Hatchy",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -68.33,
+        73.17999,
+        8.732123
+      ]
+    },
+    {
+      "index": 50,
+      "lightmapIndex": 2,
+      "lightmapST": [
+        0.5392715334892273,
+        0.5393714904785156,
+        -0.00127222272567451,
+        -0.0012726132990792394
+      ],
+      "targetObject": "532",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Attic/AtticWalls",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -48.1304,
+        71.75863,
+        -14.654223
+      ]
+    },
+    {
+      "index": 51,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.17347352206707,
+        0.17253358662128448,
+        0.8097985982894897,
+        0.6379048228263855
+      ],
+      "targetObject": "534",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Attic/Labyrinth_HelicopterPlatform",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        59.32788,
+        67.146736,
+        40.142
+      ]
+    },
+    {
+      "index": 52,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.008441452868282795,
+        0.008408156223595142,
+        0.4921471178531647,
+        0.7239410877227783
+      ],
+      "targetObject": "535",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/Lamp",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.5214651,
+        26.6436,
+        69.6
+      ]
+    },
+    {
+      "index": 53,
+      "lightmapIndex": 2,
+      "lightmapST": [
+        0.46442535519599915,
+        0.4644254446029663,
+        -0.0009798549581319094,
+        0.5356100797653198
+      ],
+      "targetObject": "536",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/HelicopterEndScene/Helicopter_HUEY/Helicopter_Huey",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 54,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        1.0008310079574585,
+        0.9993372559547424,
+        0.2542920410633087,
+        -0.055670954287052155
+      ],
+      "targetObject": "537",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/WindowEndScene",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -50.7916,
+        16.893715,
+        67.49999
+      ]
+    },
+    {
+      "index": 55,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.01526316162198782,
+        0.015264266170561314,
+        0.4732610881328583,
+        0.8126745820045471
+      ],
+      "targetObject": "538",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/HelicopterEndScene/Helicopter_HUEY/Rotor_Back",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 56,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        1.000830888748169,
+        0.9993371367454529,
+        0.28328344225883484,
+        -0.05567088723182678
+      ],
+      "targetObject": "539",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/Designs/GrandpaHouse/Outside/WindowEndScene",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -50.7916,
+        46.314354,
+        67.49999
+      ]
+    },
+    {
+      "index": 57,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.4347056746482849,
+        0.4347003400325775,
+        0.5652943253517151,
+        0.0012518969597294927
+      ],
+      "targetObject": "629",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/EnemyPresence/GranpaParent/GrandpaAnimatedTest3/Grandpa",
+      "rendererClass": "SkinnedMeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        -7.450581e-09
+      ]
+    },
+    {
+      "index": 58,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.5583252906799316,
+        0.5583245158195496,
+        0.002793004969134927,
+        0.0027930052019655704
+      ],
+      "targetObject": "630",
+      "targetPrefab": "0",
+      "hierarchyPath": "EscapeScene/EnemyPresence/GrannyParent/GrannyTest6/Granny",
+      "rendererClass": "SkinnedMeshRenderer",
+      "localPos": [
+        -0.23201856,
+        0.0,
+        -0.46403712
+      ]
+    }
+  ]
+}

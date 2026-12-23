@@ -1,0 +1,5154 @@
+{
+  "sceneGuid": "4390d7eb15bba844c96dd46f12b9ae49",
+  "scenePath": "Assets/Scenes/Scene.unity",
+  "sourceVersion": "6000.6.0f1",
+  "lightmapsMode": 1,
+  "ambientProbeSH": [
+    0.0154885184019804,
+    0.0009832987561821938,
+    -0.0011429022997617722,
+    -2.639458398334682e-05,
+    0.0001506448315922171,
+    -6.342731649056077e-05,
+    0.002298065461218357,
+    0.0004980963421985507,
+    0.006828157231211662,
+    0.012507000006735325,
+    0.0009600154589861631,
+    -0.0009545078501105309,
+    -6.436069088522345e-05,
+    0.0001426588132744655,
+    -6.932714313734323e-05,
+    0.0018324723932892084,
+    0.0003688670403789729,
+    0.005466056987643242,
+    0.011388154700398445,
+    0.001129273558035493,
+    -0.0008122124709188938,
+    -3.235183248762041e-05,
+    0.0001750970259308815,
+    -0.00010094531171489507,
+    0.00164236209820956,
+    0.00029164168518036604,
+    0.004898321349173784
+  ],
+  "lightmaps": [
+    {
+      "colorGuid": "2e10f8fd5c9d6204b9755f81252d24ab",
+      "colorPath": "Assets/Scenes/Scene/LMGroup_DoorHouse_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "d5a46b315c200af4580b0b2c00b6609d",
+      "colorPath": "Assets/Scenes/Scene/LMGroup_WardrobeDoor_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "fd50330c30e795a4b98a4de963883516",
+      "colorPath": "Assets/Scenes/Scene/LMGroup_Baby_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "89912fb7ed8ba2341993a9eb330983c7",
+      "colorPath": "Assets/Scenes/Scene/LMGroup_Granny_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "db3445afcce1bbf428749fe0f6b89945",
+      "colorPath": "Assets/Scenes/Scene/LMGroup_PianoClosed_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "309b3a448645af14da78537d6eed51ca",
+      "colorPath": "Assets/Scenes/Scene/LMGroup_Grandpa_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "47fcb457c9f9ce0448c53a061bb795bb",
+      "colorPath": "Assets/Scenes/Scene/LMGroup_BatBloody_final.texture2D",
+      "dirGuid": "d22229d09f8643049bfe091d34c7bc68",
+      "dirPath": "Assets/Scenes/EndScene/emptyDirection.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "ef945b1845ce5d44b8ab26f03b7637b1",
+      "colorPath": "Assets/Scenes/Scene/Scene_LM0_final.texture2D",
+      "dirGuid": "9b000db0c92c13941addb6d7e24492ad",
+      "dirPath": "Assets/Scenes/Scene/Scene_LM0_dir.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "bd92abb005397dc418b78ac7c43ebeb6",
+      "colorPath": "Assets/Scenes/Scene/Scene_LMA1_final.texture2D",
+      "dirGuid": "3027ede08f87c194cacbcd9c76d698ff",
+      "dirPath": "Assets/Scenes/Scene/Scene_LMA1_dir.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    },
+    {
+      "colorGuid": "d0d08f6a21e744841bc0055af0b7160a",
+      "colorPath": "Assets/Scenes/Scene/Scene_LMA2_final.texture2D",
+      "dirGuid": "632c83a111e088049a102f457df1c3b2",
+      "dirPath": "Assets/Scenes/Scene/Scene_LMA2_dir.texture2D",
+      "shadowGuid": "",
+      "shadowPath": ""
+    }
+  ],
+  "renderers": [
+    {
+      "index": 0,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.035313837230205536,
+        0.03443450108170509,
+        0.5564916133880615,
+        0.8637422919273376
+      ],
+      "targetObject": "6316",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CabinetPieces/CabinetHouseDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 1,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.017585350200533867,
+        0.017550721764564514,
+        0.8544729351997375,
+        0.30752840638160706
+      ],
+      "targetObject": "6317",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/KitchenDoors/KitchenDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 2,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03279230371117592,
+        0.032781101763248444,
+        0.964658260345459,
+        0.395436555147171
+      ],
+      "targetObject": "6325",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CellarDoors/DoorCellar",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 3,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012855351902544498,
+        0.012811103835701942,
+        0.9846177697181702,
+        0.3457297384738922
+      ],
+      "targetObject": "6327",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/WoodenBoxes/WoodboxLockParentBalcony/WoodenboxLock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 4,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.06862781196832657,
+        0.06724975258111954,
+        0.6514772772789001,
+        0.7068039178848267
+      ],
+      "targetObject": "6328",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/BalconyDoorParent/BalconyDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 5,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.20853836834430695,
+        0.18393109738826752,
+        0.575973629951477,
+        0.04778299853205681
+      ],
+      "targetObject": "6329",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/SmallCabinet/CabinetDoorBathroom",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 6,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01849263161420822,
+        0.0185103602707386,
+        0.9795238375663757,
+        0.5261817574501038
+      ],
+      "targetObject": "6330",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/GridDoorAttic",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -31.1832,
+        59.416,
+        -23.7094
+      ]
+    },
+    {
+      "index": 7,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.05916286259889603,
+        0.05915994197130203,
+        0.8152981996536255,
+        0.5318889617919922
+      ],
+      "targetObject": "6331",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/BookshelfWeapon",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        13.257,
+        12.8517,
+        -20.7927
+      ]
+    },
+    {
+      "index": 8,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.018432660028338432,
+        0.018667003139853477,
+        0.5696890354156494,
+        0.7268821001052856
+      ],
+      "targetObject": "6333",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/GridMainDoorLocked",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.19367,
+        28.1848,
+        59.0215
+      ]
+    },
+    {
+      "index": 9,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03531385213136673,
+        0.03443451598286629,
+        0.2592809498310089,
+        0.9775102138519287
+      ],
+      "targetObject": "6334",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CabinetPieces/CabinetHouseDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 10,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0021041622385382652,
+        0.002104185987263918,
+        0.37968045473098755,
+        0.4537602961063385
+      ],
+      "targetObject": "6335",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ChainCutting/ChainPart/ChainBoxL",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -3.291,
+        0.0244293,
+        0.0442188
+      ]
+    },
+    {
+      "index": 11,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0010498459450900555,
+        0.0010657068341970444,
+        0.3834376037120819,
+        0.42209166288375854
+      ],
+      "targetObject": "6336",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ChainMainDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        5.43471,
+        19.6526,
+        63.4934
+      ]
+    },
+    {
+      "index": 12,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0020750481635332108,
+        0.002075072145089507,
+        0.3796805739402771,
+        0.4573133587837219
+      ],
+      "targetObject": "6337",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ChainCutting/ChainPart/ChainBoxR",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        3.359,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 13,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03282445669174194,
+        0.03281324729323387,
+        0.9646581411361694,
+        0.36193978786468506
+      ],
+      "targetObject": "6338",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CellarDoors/DoorCellar",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 14,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.0618826262652874,
+        0.06184292584657669,
+        0.753133237361908,
+        0.5318784713745117
+      ],
+      "targetObject": "6340",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseDoorFrames",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -3.31663,
+        41.7748,
+        26.1038
+      ]
+    },
+    {
+      "index": 15,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023573944345116615,
+        0.023502126336097717,
+        0.6185891032218933,
+        0.9566987752914429
+      ],
+      "targetObject": "6341",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.65,
+        0.0
+      ]
+    },
+    {
+      "index": 16,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03768939524888992,
+        0.03769261762499809,
+        0.8444409966468811,
+        0.6604649424552917
+      ],
+      "targetObject": "6342",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/AtticDoors/AtticDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 17,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.20598618686199188,
+        0.19694173336029053,
+        0.7205024361610413,
+        0.7355877161026001
+      ],
+      "targetObject": "6343",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/DoorsWashBathroom/DoorsWashin",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        77.5009,
+        1.50879,
+        -32.5211
+      ]
+    },
+    {
+      "index": 18,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.205985888838768,
+        0.19694145023822784,
+        0.7205024361610413,
+        0.7644914388656616
+      ],
+      "targetObject": "6344",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/DoorsWashBathroom/DoorsWashin",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        73.9761,
+        1.50879,
+        -29.0045
+      ]
+    },
+    {
+      "index": 19,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.061871156096458435,
+        0.061874981969594955,
+        0.6279886960983276,
+        0.5318783521652222
+      ],
+      "targetObject": "6346",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -37.3079,
+        1.04036,
+        -60.3243
+      ]
+    },
+    {
+      "index": 20,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.11458779126405716,
+        0.11458662897348404,
+        0.8688337206840515,
+        0.2422906756401062
+      ],
+      "targetObject": "6347",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        8.83881,
+        29.6118,
+        -71.9017
+      ]
+    },
+    {
+      "index": 21,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.06758133322000504,
+        0.06758324801921844,
+        0.2988053262233734,
+        0.8231146931648254
+      ],
+      "targetObject": "6348",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -23.671,
+        6.47024,
+        9.4968
+      ]
+    },
+    {
+      "index": 22,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.10257337987422943,
+        0.10257336497306824,
+        0.2228209227323532,
+        0.6414934396743774
+      ],
+      "targetObject": "6349",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -85.092,
+        41.0957,
+        60.3461
+      ]
+    },
+    {
+      "index": 23,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.061313141137361526,
+        0.06130392104387283,
+        0.6907719373703003,
+        0.5318805575370789
+      ],
+      "targetObject": "6350",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -23.4277,
+        32.4689,
+        30.0471
+      ]
+    },
+    {
+      "index": 24,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.001546408049762249,
+        0.0015448626363649964,
+        0.38306060433387756,
+        0.46436354517936707
+      ],
+      "targetObject": "6351",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Hanger",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        12.6568,
+        0.288,
+        -0.886
+      ]
+    },
+    {
+      "index": 25,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.01759834960103035,
+        0.017583543434739113,
+        0.6617546081542969,
+        0.3075282871723175
+      ],
+      "targetObject": "6353",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/GridPush",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        16.3325,
+        1.77093,
+        9.19212
+      ]
+    },
+    {
+      "index": 26,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.3170355558395386,
+        0.3132467269897461,
+        0.3335022032260895,
+        0.6742241382598877
+      ],
+      "targetObject": "6354",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HidingLockerPieces/HideLockerDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 27,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012273103930056095,
+        0.012221906334161758,
+        0.78743577003479,
+        0.9833236336708069
+      ],
+      "targetObject": "6355",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/MiniDrawer",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        3.28,
+        0.0
+      ]
+    },
+    {
+      "index": 28,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01835821568965912,
+        0.018365604802966118,
+        0.9164361953735352,
+        0.680285632610321
+      ],
+      "targetObject": "6357",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/CardboardMovable",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        7.165,
+        1.7759,
+        10.249
+      ]
+    },
+    {
+      "index": 29,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.43918734788894653,
+        0.4368959069252014,
+        0.046785905957221985,
+        0.04679485410451889
+      ],
+      "targetObject": "6359",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/WardrobePieces/WardrobeDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 30,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.018939541652798653,
+        0.01890493743121624,
+        0.9798197150230408,
+        0.44844335317611694
+      ],
+      "targetObject": "6360",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/KitchenDoors/KitchenDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 31,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.013010628521442413,
+        0.011601417325437069,
+        0.8015158176422119,
+        0.36030247807502747
+      ],
+      "targetObject": "6361",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/ClockDoor/ClockDoorClosed",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 32,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.05997147783637047,
+        0.05529513210058212,
+        0.6860285401344299,
+        0.983155369758606
+      ],
+      "targetObject": "6362",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Lamp",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        21.8129,
+        -4.41372,
+        9.37394
+      ]
+    },
+    {
+      "index": 33,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.001194729353301227,
+        0.0013758311979472637,
+        0.38343703746795654,
+        0.4177875816822052
+      ],
+      "targetObject": "6363",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/ClockP",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        24.9887,
+        12.5125,
+        15.7626
+      ]
+    },
+    {
+      "index": 34,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01493318472057581,
+        0.014991848729550838,
+        0.3699699640274048,
+        0.7972965836524963
+      ],
+      "targetObject": "6364",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Table",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        2.43593,
+        -4.17499,
+        -7.9545
+      ]
+    },
+    {
+      "index": 35,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.05997166410088539,
+        0.055295322090387344,
+        0.7425699234008789,
+        0.6848926544189453
+      ],
+      "targetObject": "6365",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Lamp",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.26284,
+        1.77322,
+        -6.0514
+      ]
+    },
+    {
+      "index": 36,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.014933194033801556,
+        0.014991858042776585,
+        0.3699699640274048,
+        0.7810838222503662
+      ],
+      "targetObject": "6366",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Table",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.36989,
+        2.02782,
+        -6.57481
+      ]
+    },
+    {
+      "index": 37,
+      "lightmapIndex": 4,
+      "lightmapST": [
+        0.2629718780517578,
+        0.2633851170539856,
+        0.7370281219482422,
+        0.01080766599625349
+      ],
+      "targetObject": "6367",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/MicroDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        81.04,
+        41.6057,
+        27.57
+      ]
+    },
+    {
+      "index": 38,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.05692293867468834,
+        0.05692293867468834,
+        0.9335604906082153,
+        0.5318976640701294
+      ],
+      "targetObject": "6368",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/Carpets/CarpetObject",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -2.23501,
+        0.224174,
+        -43.0522
+      ]
+    },
+    {
+      "index": 39,
+      "lightmapIndex": 4,
+      "lightmapST": [
+        0.8189490437507629,
+        0.8219705820083618,
+        -0.00454246811568737,
+        -0.00460289791226387
+      ],
+      "targetObject": "6369",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/PianoH/PianoClosed",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -4.99,
+        -0.0
+      ]
+    },
+    {
+      "index": 40,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.017949918285012245,
+        0.01702839508652687,
+        0.8864208459854126,
+        0.9833048582077026
+      ],
+      "targetObject": "6371",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/PlankDoorNotBR",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -8.28643,
+        9.94644,
+        63.0933
+      ]
+    },
+    {
+      "index": 41,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.017949922010302544,
+        0.01702840067446232,
+        0.8671450614929199,
+        0.9833048582077026
+      ],
+      "targetObject": "6372",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/PlankDoorNotBR",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.61339,
+        15.5173,
+        63.0933
+      ]
+    },
+    {
+      "index": 42,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012450110167264938,
+        0.012450110167264938,
+        0.3699796497821808,
+        0.8744695782661438
+      ],
+      "targetObject": "6373",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/SafeDoorHolder/SafeDoorLocked",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        -0.024
+      ]
+    },
+    {
+      "index": 43,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0235175471752882,
+        0.02026335336267948,
+        0.7767075300216675,
+        0.36026865243911743
+      ],
+      "targetObject": "6375",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCamera1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.232223,
+        0.00844386
+      ]
+    },
+    {
+      "index": 44,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012440834194421768,
+        0.012440832331776619,
+        0.8806034922599792,
+        0.6824916005134583
+      ],
+      "targetObject": "6377",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Painting",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        22.8187,
+        -0.840313,
+        -7.88378
+      ]
+    },
+    {
+      "index": 45,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.02500031515955925,
+        0.02500031515955925,
+        0.9692527651786804,
+        0.8499497175216675
+      ],
+      "targetObject": "6378",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Painting",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        12.7037,
+        5.36322,
+        -0.569894
+      ]
+    },
+    {
+      "index": 46,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.025000324472784996,
+        0.025000324472784996,
+        0.9692527651786804,
+        0.8238521218299866
+      ],
+      "targetObject": "6379",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Painting",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        4.08412,
+        -0.840313,
+        -5.76295
+      ]
+    },
+    {
+      "index": 47,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012440826743841171,
+        0.012440825812518597,
+        0.8943263292312622,
+        0.6824916005134583
+      ],
+      "targetObject": "6380",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Painting",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        9.58283,
+        -0.475469,
+        -2.34299
+      ]
+    },
+    {
+      "index": 48,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.05036606267094612,
+        0.05036403238773346,
+        0.7805627584457397,
+        0.6034442782402039
+      ],
+      "targetObject": "6381",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/CellarPlace/IronMaiden",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.527103,
+        0.356359,
+        -0.0205893
+      ]
+    },
+    {
+      "index": 49,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0250003132969141,
+        0.02500031143426895,
+        0.9692527651786804,
+        0.8760472536087036
+      ],
+      "targetObject": "6382",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Painting",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        31.977,
+        -0.598763,
+        1.19
+      ]
+    },
+    {
+      "index": 50,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.014036531560122967,
+        0.014039969071745872,
+        0.36997345089912415,
+        0.8290166258811951
+      ],
+      "targetObject": "6384",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/ValveGrille",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        31.8501,
+        1.60648,
+        -7.07064
+      ]
+    },
+    {
+      "index": 51,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.011142122559249401,
+        0.011145561002194881,
+        0.979850172996521,
+        0.5840915441513062
+      ],
+      "targetObject": "6386",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/ValveGrille",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.947,
+        7.95134,
+        -1.77117
+      ]
+    },
+    {
+      "index": 52,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.0246098805218935,
+        0.024586405605077744,
+        0.5565334558486938,
+        0.7667526602745056
+      ],
+      "targetObject": "6387",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/WoodenBoxes/WoodenBoxCellarPlaced",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        10.9409,
+        -26.6341,
+        -34.6538
+      ]
+    },
+    {
+      "index": 53,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.02963198535144329,
+        0.029521038755774498,
+        0.9692346453666687,
+        0.7295879125595093
+      ],
+      "targetObject": "6388",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/WindowLogic/WindowOpen",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        8.24026,
+        12.7624,
+        -26.903
+      ]
+    },
+    {
+      "index": 54,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012855354696512222,
+        0.012811105698347092,
+        0.9846177697181702,
+        0.33190298080444336
+      ],
+      "targetObject": "6389",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/WoodenBoxes/WoodboxLockParentCellar/WoodenboxLock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 55,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.2047015130519867,
+        0.2052074372768402,
+        0.66535484790802,
+        0.7287838459014893
+      ],
+      "targetObject": "6390",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/WoodenBoxes/WoodenboxLockVind",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -43.6587,
+        59.3785,
+        2.26779
+      ]
+    },
+    {
+      "index": 56,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012148423120379448,
+        0.012148423120379448,
+        0.7470259666442871,
+        0.983371376991272
+      ],
+      "targetObject": "6394",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/ObscureHouseDetails/BloodBed",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -6.2225,
+        -20.92,
+        60.2433
+      ]
+    },
+    {
+      "index": 57,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03283459320664406,
+        0.032823387533426285,
+        0.9646581411361694,
+        0.32843324542045593
+      ],
+      "targetObject": "6397",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CellarDoors/DoorCellar",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 58,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.007045564707368612,
+        0.007045564707368612,
+        0.3700282871723175,
+        0.8883495330810547
+      ],
+      "targetObject": "6398",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak1 (1)/Leak1 (2)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 59,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.005700935143977404,
+        0.005700935143977404,
+        0.37853872776031494,
+        0.8883495330810547
+      ],
+      "targetObject": "6399",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak1 (1)/Leak1 (3)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        -5.04,
+        -6.14
+      ]
+    },
+    {
+      "index": 60,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.017447205260396004,
+        0.017447205260396004,
+        0.9738414287567139,
+        0.680652916431427
+      ],
+      "targetObject": "6401",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak2 (3)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        8.38852,
+        2.64265,
+        6.92257
+      ]
+    },
+    {
+      "index": 61,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01890713721513748,
+        0.01887253299355507,
+        0.9798198342323303,
+        0.48762983083724976
+      ],
+      "targetObject": "6405",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/KitchenDoors/KitchenDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 62,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012273096479475498,
+        0.01222190074622631,
+        0.8010761737823486,
+        0.9833236336708069
+      ],
+      "targetObject": "6407",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/MiniDrawer",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        3.49,
+        0.0
+      ]
+    },
+    {
+      "index": 63,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01763824187219143,
+        0.01763824187219143,
+        0.979893684387207,
+        0.565031886100769
+      ],
+      "targetObject": "6408",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak2",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        8.74243,
+        2.64265,
+        -4.50351
+      ]
+    },
+    {
+      "index": 64,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0027762730605900288,
+        0.001994168385863304,
+        0.379677414894104,
+        0.48570212721824646
+      ],
+      "targetObject": "6409",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/CameChangeButtonHolder/SoundEffectsGameChanger",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        -1.01233
+      ]
+    },
+    {
+      "index": 65,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.023517560213804245,
+        0.020263364538550377,
+        0.3021441698074341,
+        0.99110347032547
+      ],
+      "targetObject": "6413",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCamera4",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.232223,
+        0.00844386
+      ]
+    },
+    {
+      "index": 66,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.017447207123041153,
+        0.017447207123041153,
+        0.9549293518066406,
+        0.680652916431427
+      ],
+      "targetObject": "6418",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak2 (4)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        9.88419,
+        2.64265,
+        9.92655
+      ]
+    },
+    {
+      "index": 67,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.02351757138967514,
+        0.02026337943971157,
+        0.27737686038017273,
+        0.99110347032547
+      ],
+      "targetObject": "6425",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCamera5",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.232223,
+        0.00844386
+      ]
+    },
+    {
+      "index": 68,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023573948070406914,
+        0.023502128198742867,
+        0.5954638719558716,
+        0.9345696568489075
+      ],
+      "targetObject": "6427",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.61,
+        0.0
+      ]
+    },
+    {
+      "index": 69,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0015464054886251688,
+        0.0015448600752279162,
+        0.38302281498908997,
+        0.47219279408454895
+      ],
+      "targetObject": "6431",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/Hanger",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        14.4083,
+        0.288,
+        -0.886
+      ]
+    },
+    {
+      "index": 70,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023573948070406914,
+        0.023502128198742867,
+        0.5954638719558716,
+        0.9566987752914429
+      ],
+      "targetObject": "6432",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.61,
+        0.0
+      ]
+    },
+    {
+      "index": 71,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.023517580702900887,
+        0.02026338502764702,
+        0.25260958075523376,
+        0.99110347032547
+      ],
+      "targetObject": "6439",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCamera2",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.232223,
+        0.00844386
+      ]
+    },
+    {
+      "index": 72,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.003434277605265379,
+        0.003434277605265379,
+        0.37968868017196655,
+        0.4044669568538666
+      ],
+      "targetObject": "6446",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.60004,
+        -2.77757,
+        -3.57936
+      ]
+    },
+    {
+      "index": 73,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.017638245597481728,
+        0.017638245597481728,
+        0.979893684387207,
+        0.5459287762641907
+      ],
+      "targetObject": "6449",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak2 (1)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        10.1728,
+        2.64265,
+        -1.26148
+      ]
+    },
+    {
+      "index": 74,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.33488625288009644,
+        0.3349705934524536,
+        0.33343246579170227,
+        0.0016188406152650714
+      ],
+      "targetObject": "6450",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDoors/DoorHouseSecurity",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 75,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.023517552763223648,
+        0.02026336081326008,
+        0.7519402503967285,
+        0.36026865243911743
+      ],
+      "targetObject": "6451",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCamera3",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.232223,
+        0.00844386
+      ]
+    },
+    {
+      "index": 76,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01899619959294796,
+        0.018961593508720398,
+        0.9798194766044617,
+        0.42878004908561707
+      ],
+      "targetObject": "6452",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/KitchenDoors/KitchenDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 77,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.3350217640399933,
+        0.33510610461235046,
+        0.0016186406137421727,
+        0.0016183112747967243
+      ],
+      "targetObject": "6457",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDoors/DoorHouse",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 78,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.01745397038757801,
+        0.017461366951465607,
+        0.8729273676872253,
+        0.30724772810935974
+      ],
+      "targetObject": "6458",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/MovingFurniture/CardboardMovable",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        7.15447,
+        3.34462,
+        10.2364
+      ]
+    },
+    {
+      "index": 79,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023573951795697212,
+        0.023502135649323463,
+        0.5555936098098755,
+        0.9749963879585266
+      ],
+      "targetObject": "6459",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.65,
+        0.0
+      ]
+    },
+    {
+      "index": 80,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0020750421099364758,
+        0.002075066091492772,
+        0.3796805739402771,
+        0.46083739399909973
+      ],
+      "targetObject": "6462",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ChainCutting/ChainPart/ChainBoxR",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        3.359,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 81,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0005176046397536993,
+        -0.0002644999185577035,
+        0.3839479684829712,
+        0.41167783737182617
+      ],
+      "targetObject": "6463",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/CameChangeButtonHolder/HolderUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -0.78319,
+        -2.26116
+      ]
+    },
+    {
+      "index": 82,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0021041652653366327,
+        0.0021041890140622854,
+        0.37968045473098755,
+        0.450207382440567
+      ],
+      "targetObject": "6467",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ChainCutting/ChainPart/ChainBoxL",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -3.291,
+        0.0244293,
+        0.0442188
+      ]
+    },
+    {
+      "index": 83,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023573951795697212,
+        0.023502135649323463,
+        0.5954638719558716,
+        0.9124405384063721
+      ],
+      "targetObject": "6470",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.79,
+        0.0
+      ]
+    },
+    {
+      "index": 84,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.017447205260396004,
+        0.017447205260396004,
+        0.9693503975868225,
+        0.9794334769248962
+      ],
+      "targetObject": "6474",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak2 (2)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        9.11529,
+        2.64265,
+        3.7311
+      ]
+    },
+    {
+      "index": 85,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01890713721513748,
+        0.01887253299355507,
+        0.9798198342323303,
+        0.4680522084236145
+      ],
+      "targetObject": "6481",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/KitchenDoors/KitchenDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 86,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03531385585665703,
+        0.034434519708156586,
+        0.22308366000652313,
+        0.9775102138519287
+      ],
+      "targetObject": "6482",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CabinetPieces/CabinetHouseDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 87,
+      "lightmapIndex": 1,
+      "lightmapST": [
+        0.4391869604587555,
+        0.436895489692688,
+        0.046785905957221985,
+        0.5631045699119568
+      ],
+      "targetObject": "6484",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/WardrobePieces/WardrobeDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 88,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.017596958205103874,
+        0.017596958205103874,
+        0.9358674883842468,
+        0.680652916431427
+      ],
+      "targetObject": "6485",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak2 (5)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        9.80625,
+        2.64265,
+        -7.17886
+      ]
+    },
+    {
+      "index": 89,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0017078148666769266,
+        0.0009257104247808456,
+        0.3796817660331726,
+        0.4884651303291321
+      ],
+      "targetObject": "6486",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/CameChangeButtonHolder",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -83.27,
+        43.79,
+        -61.56
+      ]
+    },
+    {
+      "index": 90,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.012273105792701244,
+        0.012221909128129482,
+        0.7737953066825867,
+        0.9833236336708069
+      ],
+      "targetObject": "6487",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/MiniDrawer",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        3.49,
+        0.0
+      ]
+    },
+    {
+      "index": 91,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.3348860740661621,
+        0.3349704444408417,
+        0.6651139259338379,
+        0.0016188411973416805
+      ],
+      "targetObject": "6491",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDoors/DoorHouse",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 92,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.018432723358273506,
+        0.018667062744498253,
+        0.3397276699542999,
+        0.6617095470428467
+      ],
+      "targetObject": "6493",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/GridMainDoorOpen",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.19367,
+        28.1848,
+        59.0215
+      ]
+    },
+    {
+      "index": 93,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.02357396110892296,
+        0.02350214309990406,
+        0.5555936098098755,
+        0.9307381510734558
+      ],
+      "targetObject": "6494",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.65,
+        0.0
+      ]
+    },
+    {
+      "index": 94,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03531383350491524,
+        0.034434497356414795,
+        0.5564916133880615,
+        0.8865082859992981
+      ],
+      "targetObject": "6496",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CabinetPieces/CabinetHouseDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 95,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03759010136127472,
+        0.03759332373738289,
+        0.8832926750183105,
+        0.6604653000831604
+      ],
+      "targetObject": "6498",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/AtticDoors/AtticDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 96,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.02357395552098751,
+        0.023502137511968613,
+        0.5555936098098755,
+        0.9528672695159912
+      ],
+      "targetObject": "6499",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.79,
+        0.0
+      ]
+    },
+    {
+      "index": 97,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023573949933052063,
+        0.023502133786678314,
+        0.6185891032218933,
+        0.9124405384063721
+      ],
+      "targetObject": "6501",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.79,
+        0.0
+      ]
+    },
+    {
+      "index": 98,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.3170352578163147,
+        0.31324639916419983,
+        0.6649160385131836,
+        0.533230721950531
+      ],
+      "targetObject": "6502",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HidingLockerPieces/HideLockerDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 99,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.018587371334433556,
+        0.018552763387560844,
+        0.9798210859298706,
+        0.5072087049484253
+      ],
+      "targetObject": "6509",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/KitchenDoors/KitchenDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 100,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.334611177444458,
+        0.3346955478191376,
+        0.3334335386753082,
+        0.3380158543586731
+      ],
+      "targetObject": "6511",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDoors/DoorHouse",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 101,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03531384468078613,
+        0.03443450853228569,
+        0.5564916133880615,
+        0.8409762382507324
+      ],
+      "targetObject": "6514",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/CabinetPieces/CabinetHouseDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 102,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023573948070406914,
+        0.023502128198742867,
+        0.6185891032218933,
+        0.9345696568489075
+      ],
+      "targetObject": "6515",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDrawer/DrawerUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -3.61,
+        0.0
+      ]
+    },
+    {
+      "index": 103,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.31703537702560425,
+        0.3132465183734894,
+        0.6649160385131836,
+        0.3380996584892273
+      ],
+      "targetObject": "6516",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HidingLockerPieces/HideLockerDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 104,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.007045563776046038,
+        0.007045563776046038,
+        0.2358424961566925,
+        0.9911826252937317
+      ],
+      "targetObject": "6518",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/Normal/Leak1 (1)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        18.3442,
+        -1.95811,
+        1.69826
+      ]
+    },
+    {
+      "index": 105,
+      "lightmapIndex": 6,
+      "lightmapST": [
+        0.4384104609489441,
+        0.4354795217514038,
+        0.04714943841099739,
+        0.5645204782485962
+      ],
+      "targetObject": "1867177784825460033",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Granny/GrannyParent/GrannyTest6/SlendrinaMom/Bip01 Pelvis/Bip01 Spine/Bip01 Spine1/Bip01 Spine2/Bip01 Spine3/Bip01 Neck/Bip01 R Clavicle/Bip01 R UpperArm/Bip01 R Forearm/Bip01 R Hand/BatBloody",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -12.69,
+        3.16,
+        0.3
+      ]
+    },
+    {
+      "index": 106,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.002133770612999797,
+        0.002474268665537238,
+        0.3828563988208771,
+        0.4755139946937561
+      ],
+      "targetObject": "6528",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal/LockDoor/HandleStuck",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.00740108,
+        -0.0120207,
+        0.000235805
+      ]
+    },
+    {
+      "index": 107,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.042462583631277084,
+        0.0420428030192852,
+        0.5963339805603027,
+        0.7453737854957581
+      ],
+      "targetObject": "6529",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 108,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.042323678731918335,
+        0.04190389811992645,
+        0.5963345170021057,
+        0.8797915577888489
+      ],
+      "targetObject": "6530",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 109,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.07056208699941635,
+        0.07056044787168503,
+        0.5563539266586304,
+        0.531844437122345
+      ],
+      "targetObject": "6531",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/BoatParent/Boat",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 110,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0003313527558930218,
+        0.0008708476671017706,
+        0.38394877314567566,
+        0.4093627333641052
+      ],
+      "targetObject": "6533",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/BoatParent/BoatTanklockParent/TanklockParent/BoatTankLock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 111,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.20326732099056244,
+        0.20326738059520721,
+        0.366987019777298,
+        0.32776743173599243
+      ],
+      "targetObject": "6535",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/HelicopterAnimated/Helicopter_HUEY/Helicopter_Huey",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 112,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.015261375345289707,
+        0.015262478962540627,
+        0.8311833143234253,
+        0.6824805736541748
+      ],
+      "targetObject": "6537",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/HelicopterAnimated/Helicopter_HUEY/Rotor_Back",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 113,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.3575243055820465,
+        0.3574140667915344,
+        0.38467514514923096,
+        0.3669740557670593
+      ],
+      "targetObject": "6538",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/FloorAttic",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.33301,
+        59.0696,
+        -0.232771
+      ]
+    },
+    {
+      "index": 114,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.0424039289355278,
+        0.04198414459824562,
+        0.5963342189788818,
+        0.8462117910385132
+      ],
+      "targetObject": "6539",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 115,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0021387548185884953,
+        0.002479252638295293,
+        0.379680335521698,
+        0.4755139648914337
+      ],
+      "targetObject": "6540",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal/LockDoor/HandleStuck",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.00740108,
+        -0.0120207,
+        0.000235805
+      ]
+    },
+    {
+      "index": 116,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0044700815342366695,
+        0.004454593639820814,
+        0.37967121601104736,
+        0.38655856251716614
+      ],
+      "targetObject": "6541",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal/LockDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0167698,
+        0.0148118,
+        0.0147543
+      ]
+    },
+    {
+      "index": 117,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04246257618069649,
+        0.04204279184341431,
+        0.5963339805603027,
+        0.778998076915741
+      ],
+      "targetObject": "6542",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 118,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.030904725193977356,
+        0.030893517658114433,
+        0.9682985544204712,
+        0.0329257994890213
+      ],
+      "targetObject": "6543",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/DoorBedroomHandle/DoorBedroomAttach",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 119,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0027965016197413206,
+        0.0027965016197413206,
+        0.37968868017196655,
+        0.4093661308288574
+      ],
+      "targetObject": "6547",
+      "targetPrefab": "0",
+      "hierarchyPath": "Difficulty Objects/HardFeatures/ExtraLock_Hard",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        3.73536,
+        -3.85706,
+        3.84408
+      ]
+    },
+    {
+      "index": 120,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.00884683895856142,
+        0.009539052844047546,
+        0.37721556425094604,
+        0.9525691270828247
+      ],
+      "targetObject": "6548",
+      "targetPrefab": "0",
+      "hierarchyPath": "Difficulty Objects/ExtremeFeatures/ExtremeExtraLocks/ExtremeExtraLockKeyPlace",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        1.5529,
+        -0.112612,
+        -0.0160886
+      ]
+    },
+    {
+      "index": 121,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.3506571352481842,
+        0.3505738377571106,
+        -0.0006368056056089699,
+        -0.0006364801083691418
+      ],
+      "targetObject": "6552",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/FloorPL2",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.57835,
+        29.1867,
+        -0.912028
+      ]
+    },
+    {
+      "index": 122,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0019636654760688543,
+        0.001956583932042122,
+        0.37964940071105957,
+        0.4721596837043762
+      ],
+      "targetObject": "6556",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/DoorBedroomHandle/DoorBedroomAttach/LockDoor/DoorHanLock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 123,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.3350123465061188,
+        0.33509671688079834,
+        0.00161867740098387,
+        0.3381480276584625
+      ],
+      "targetObject": "6558",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/HouseDoors/DoorHouse",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 124,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.010618138127028942,
+        0.010434341616928577,
+        0.9057667851448059,
+        0.983371376991272
+      ],
+      "targetObject": "6565",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/SewerLockerDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -11.67,
+        -60.3494,
+        42.0118
+      ]
+    },
+    {
+      "index": 125,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04241658374667168,
+        0.041996803134679794,
+        0.5963341593742371,
+        0.812622606754303
+      ],
+      "targetObject": "6567",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/SewerDoorManage/SewerDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 126,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03788470849394798,
+        0.03787313774228096,
+        0.9220444560050964,
+        0.6604642271995544
+      ],
+      "targetObject": "6568",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/HelicopterAnimated/Helicopter_HUEY/RotorSystem/Rotor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 127,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.7239073514938354,
+        0.674157977104187,
+        0.30024808645248413,
+        -0.07161687314510345
+      ],
+      "targetObject": "6569",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/HelicopterAnimated/Helicopter_HUEY/RotorSystem/Rotor_BrokenCollision/Rotor_Broken_2",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        -0.0116598,
+        2.06514
+      ]
+    },
+    {
+      "index": 128,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.010211009532213211,
+        0.010510834865272045,
+        0.8195779323577881,
+        0.6848984360694885
+      ],
+      "targetObject": "6572",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox/LockedBoxG",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0100181,
+        0.0078972,
+        0.00142506
+      ]
+    },
+    {
+      "index": 129,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.02203141339123249,
+        0.022649791091680527,
+        0.9840348958969116,
+        0.28644153475761414
+      ],
+      "targetObject": "6573",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.511,
+        10.586,
+        -4.556
+      ]
+    },
+    {
+      "index": 130,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.004463754128664732,
+        0.004448267165571451,
+        0.37967124581336975,
+        0.3923501670360565
+      ],
+      "targetObject": "6576",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/MetalAtticDoors/DoorAtticMetal/LockDoor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0166603,
+        0.0143333,
+        0.0147543
+      ]
+    },
+    {
+      "index": 131,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.02203141711652279,
+        0.022649794816970825,
+        0.9840348958969116,
+        0.264137864112854
+      ],
+      "targetObject": "6581",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        4.292,
+        10.594,
+        -8.329
+      ]
+    },
+    {
+      "index": 132,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.08602768927812576,
+        0.08312566578388214,
+        0.7209709882736206,
+        0.7067419290542603
+      ],
+      "targetObject": "6582",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/HelicopterAnimated/Helicopter_HUEY/RotorSystem/Rotor/Rotor_Fixed",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0558264,
+        1.11743,
+        0.917845
+      ]
+    },
+    {
+      "index": 133,
+      "lightmapIndex": 9,
+      "lightmapST": [
+        1.0163542032241821,
+        4.174167156219482,
+        -0.015597854740917683,
+        -2.3472366333007812
+      ],
+      "targetObject": "6584",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Vehicles/HelicopterAnimated/Helicopter_HUEY/RotorSystem/Rotor_BrokenCollision",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        1.22559,
+        24.5317,
+        20.15
+      ]
+    },
+    {
+      "index": 134,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.022031400352716446,
+        0.022649776190519333,
+        0.9840348958969116,
+        0.30874523520469666
+      ],
+      "targetObject": "6590",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -3.18,
+        -2.812,
+        -19.553
+      ]
+    },
+    {
+      "index": 135,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.010211004875600338,
+        0.010510829277336597,
+        0.936787486076355,
+        0.9831611514091492
+      ],
+      "targetObject": "6592",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox/LockedBoxG",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0100181,
+        0.0078972,
+        0.00142506
+      ]
+    },
+    {
+      "index": 136,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.02912846952676773,
+        0.026169830933213234,
+        0.8691675066947937,
+        0.357931911945343
+      ],
+      "targetObject": "6593",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/LabyrinthObjects/Attic_Hatchy",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -68.33,
+        73.18,
+        8.73212
+      ]
+    },
+    {
+      "index": 137,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.026049425825476646,
+        0.026030398905277252,
+        0.9692486524581909,
+        0.7968634963035583
+      ],
+      "targetObject": "6598",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/OpenableInteractables/Doors/BackyardDoor/BackyardDoorBaby",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 138,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0015650459099560976,
+        0.0015484075993299484,
+        0.3829817771911621,
+        0.4794192314147949
+      ],
+      "targetObject": "6599",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/BackyardClock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -49.5703,
+        6.71483,
+        -99.1904
+      ]
+    },
+    {
+      "index": 139,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.021795857697725296,
+        0.021745264530181885,
+        0.5565444827079773,
+        0.9093238711357117
+      ],
+      "targetObject": "6600",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/SquidMonster/Backyard_WaterBlocker",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        11.118,
+        17.3926,
+        -32.5624
+      ]
+    },
+    {
+      "index": 140,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.00709828594699502,
+        0.007065926678478718,
+        0.24421097338199615,
+        0.9910413026809692
+      ],
+      "targetObject": "6602",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/BunkerSCR",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        43.7409,
+        -14.3566,
+        -104.494
+      ]
+    },
+    {
+      "index": 141,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.010211005806922913,
+        0.010510832071304321,
+        0.9174412488937378,
+        0.9831611514091492
+      ],
+      "targetObject": "6603",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox/LockedBoxG",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0100181,
+        0.0078972,
+        0.00142506
+      ]
+    },
+    {
+      "index": 142,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.004659037571400404,
+        0.004849875811487436,
+        0.3796882927417755,
+        0.398152619600296
+      ],
+      "targetObject": "2906383007959778589",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Baby/BackyardPlate",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        3.6098,
+        16.7784,
+        -31.3568
+      ]
+    },
+    {
+      "index": 143,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.003058857750147581,
+        0.002607310889288783,
+        0.3795055150985718,
+        0.46831467747688293
+      ],
+      "targetObject": "5607114156879526048",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Baby/MeatOnPlateBaby",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        3.59665,
+        16.8569,
+        -31.268
+      ]
+    },
+    {
+      "index": 144,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.24401167035102844,
+        0.24400964379310608,
+        0.7520321011543274,
+        0.0007324429461732507
+      ],
+      "targetObject": "6607",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/CellarPlace",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -34.3074,
+        -13.4796,
+        12.7725
+      ]
+    },
+    {
+      "index": 145,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.037876877933740616,
+        0.03849548473954201,
+        0.9685928821563721,
+        0.7575388550758362
+      ],
+      "targetObject": "6608",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/Labyrinth_FallHatch",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        48.2256,
+        58.785,
+        -1.29835
+      ]
+    },
+    {
+      "index": 146,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04643703252077103,
+        0.04643703252077103,
+        0.8832584023475647,
+        0.6036409735679626
+      ],
+      "targetObject": "6609",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (33)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -14.9728,
+        19.4782,
+        -18.546
+      ]
+    },
+    {
+      "index": 147,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282213300466537,
+        0.024282213300466537,
+        0.9647864103317261,
+        0.48052605986595154
+      ],
+      "targetObject": "6610",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (20)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -15.4331,
+        3.511,
+        -12.026
+      ]
+    },
+    {
+      "index": 148,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282213300466537,
+        0.024282213300466537,
+        0.9647864103317261,
+        0.4290298521518707
+      ],
+      "targetObject": "6611",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (24)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.7461,
+        3.511,
+        -8.886
+      ]
+    },
+    {
+      "index": 149,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.21915781497955322
+      ],
+      "targetObject": "6613",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (13)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.70731,
+        3.511,
+        -8.886
+      ]
+    },
+    {
+      "index": 150,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282213300466537,
+        0.024282213300466537,
+        0.9684192538261414,
+        0.2964021563529968
+      ],
+      "targetObject": "6616",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (17)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -5.29296,
+        3.511,
+        -6.376
+      ]
+    },
+    {
+      "index": 151,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.11616537719964981
+      ],
+      "targetObject": "6617",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (22)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.7461,
+        3.511,
+        -8.886
+      ]
+    },
+    {
+      "index": 152,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04643705487251282,
+        0.04643705487251282,
+        0.17443454265594482,
+        0.8775920271873474
+      ],
+      "targetObject": "6620",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (34)/Leak2 (27)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        2.12215e-05,
+        0.0
+      ]
+    },
+    {
+      "index": 153,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.04640499874949455,
+        0.04640499874949455,
+        0.32952260971069336,
+        0.9527599215507507
+      ],
+      "targetObject": "6622",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (33)/Leak2 (27)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        2.12215e-05,
+        0.0
+      ]
+    },
+    {
+      "index": 154,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.09041726589202881
+      ],
+      "targetObject": "6625",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (31)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.33611,
+        3.511,
+        -17.456
+      ]
+    },
+    {
+      "index": 155,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282213300466537,
+        0.024282213300466537,
+        0.9647864103317261,
+        0.5062741637229919
+      ],
+      "targetObject": "6628",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (10)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -10.1679,
+        3.511,
+        -8.886
+      ]
+    },
+    {
+      "index": 156,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.024265453219413757,
+        0.024265453219413757,
+        0.9693503975868225,
+        0.9279727935791016
+      ],
+      "targetObject": "6629",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (29)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -5.29296,
+        3.511,
+        -6.376
+      ]
+    },
+    {
+      "index": 157,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.24490593373775482
+      ],
+      "targetObject": "6630",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (09)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -10.1679,
+        3.511,
+        -8.886
+      ]
+    },
+    {
+      "index": 158,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04643703252077103,
+        0.04643703252077103,
+        0.17443454265594482,
+        0.9254949688911438
+      ],
+      "targetObject": "6631",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (34)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -14.9781,
+        19.4782,
+        -12.936
+      ]
+    },
+    {
+      "index": 159,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282213300466537,
+        0.024282213300466537,
+        0.9684192538261414,
+        0.2706540524959564
+      ],
+      "targetObject": "6632",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (7)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        1.52228,
+        3.511,
+        -12.026
+      ]
+    },
+    {
+      "index": 160,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.1419134885072708
+      ],
+      "targetObject": "6633",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (16)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -2.14068,
+        3.511,
+        -17.456
+      ]
+    },
+    {
+      "index": 161,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.018215486779808998,
+        0.018215486779808998,
+        0.979893684387207,
+        0.38949334621429443
+      ],
+      "targetObject": "6637",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (12)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -12.0093,
+        3.511,
+        -6.376
+      ]
+    },
+    {
+      "index": 162,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.19340971112251282
+      ],
+      "targetObject": "6638",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (14)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.70731,
+        3.511,
+        -8.886
+      ]
+    },
+    {
+      "index": 163,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.024265455082058907,
+        0.024265455082058907,
+        0.9693503975868225,
+        0.9022424817085266
+      ],
+      "targetObject": "6640",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (19)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -15.4331,
+        3.511,
+        -12.026
+      ]
+    },
+    {
+      "index": 164,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.16766159236431122
+      ],
+      "targetObject": "6643",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (15)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        1.52228,
+        3.511,
+        -12.026
+      ]
+    },
+    {
+      "index": 165,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282213300466537,
+        0.024282213300466537,
+        0.9647864103317261,
+        0.45477795600891113
+      ],
+      "targetObject": "6648",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (21)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        6.33611,
+        3.511,
+        -17.456
+      ]
+    },
+    {
+      "index": 166,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.018215486779808998,
+        0.018215486779808998,
+        0.979893684387207,
+        0.40917372703552246
+      ],
+      "targetObject": "6650",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (23)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -12.0093,
+        3.511,
+        -6.376
+      ]
+    },
+    {
+      "index": 167,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282213300466537,
+        0.024282213300466537,
+        0.3365040719509125,
+        0.9668001532554626
+      ],
+      "targetObject": "6652",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (11)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -6.95451,
+        3.511,
+        -12.026
+      ]
+    },
+    {
+      "index": 168,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024282217025756836,
+        0.024282217025756836,
+        0.9684192538261414,
+        0.0646691545844078
+      ],
+      "targetObject": "6663",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (8)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -2.14068,
+        3.511,
+        -17.456
+      ]
+    },
+    {
+      "index": 169,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.024265453219413757,
+        0.024265453219413757,
+        0.9693503975868225,
+        0.9537031650543213
+      ],
+      "targetObject": "6666",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/Leaks/NM/Leak2 (18)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -6.95451,
+        3.511,
+        -12.026
+      ]
+    },
+    {
+      "index": 170,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.061085332185029984,
+        0.061117030680179596,
+        0.3248696029186249,
+        0.8934468030929565
+      ],
+      "targetObject": "6702",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/RocksDetailing (3)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -129.1,
+        -68.1,
+        197.5
+      ]
+    },
+    {
+      "index": 171,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.0781511515378952,
+        0.078150674700737,
+        0.22291631996631622,
+        0.7450344562530518
+      ],
+      "targetObject": "6703",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        61.6717,
+        4.6446,
+        -10.1439
+      ]
+    },
+    {
+      "index": 172,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.005943585187196732,
+        0.005930081941187382,
+        0.3772141933441162,
+        0.9703640937805176
+      ],
+      "targetObject": "6704",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ElectricTrapMainDoor/SparksHolders",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.00537632,
+        0.01036,
+        0.0171726
+      ]
+    },
+    {
+      "index": 173,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01460704393684864,
+        0.01454898901283741,
+        0.3697361350059509,
+        0.8592864274978638
+      ],
+      "targetObject": "6709",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Sewer/FencSewer",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.00835576,
+        -0.00459848,
+        -0.00745357
+      ]
+    },
+    {
+      "index": 174,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03559030964970589,
+        0.03559030964970589,
+        0.47617581486701965,
+        0.9451664686203003
+      ],
+      "targetObject": "6711",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/SquidMonster/MonsterTriggerBackyard/WaterDetailing/WaterBackyard",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0776249,
+        0.19507,
+        -0.0127247
+      ]
+    },
+    {
+      "index": 175,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.07583260536193848,
+        0.0758414939045906,
+        0.22170494496822357,
+        0.9013336896896362
+      ],
+      "targetObject": "6716",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/Rails",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -133.776,
+        -70.8313,
+        157.672
+      ]
+    },
+    {
+      "index": 176,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.23801518976688385,
+        0.23796075582504272,
+        0.7418744564056396,
+        0.36744067072868347
+      ],
+      "targetObject": "6717",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/Backyard",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.290171,
+        -4.27507,
+        -93.9538
+      ]
+    },
+    {
+      "index": 177,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0027176986914128065,
+        0.002940037054941058,
+        0.3796343207359314,
+        0.4349457025527954
+      ],
+      "targetObject": "6719",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCameraPartHold",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.056,
+        -0.306,
+        0.0
+      ]
+    },
+    {
+      "index": 178,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.08017346262931824,
+        0.07650791108608246,
+        0.8065302968025208,
+        0.7055364847183228
+      ],
+      "targetObject": "6721",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/StairsPedestal",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -17.31,
+        -49.7,
+        136.2
+      ]
+    },
+    {
+      "index": 179,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.005308218766003847,
+        0.004532716237008572,
+        0.3773925006389618,
+        0.990607738494873
+      ],
+      "targetObject": "6725",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit/ButtonMesh",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.04028,
+        0.32779,
+        -0.00044
+      ]
+    },
+    {
+      "index": 180,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.02054016664624214,
+        0.020590925589203835,
+        0.979482889175415,
+        0.3679583966732025
+      ],
+      "targetObject": "6728",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/BackyardObstacle",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        22.7124,
+        -4.34019,
+        -107.011
+      ]
+    },
+    {
+      "index": 181,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.37767571210861206,
+        0.377682626247406,
+        0.3785181939601898,
+        -0.006821210030466318
+      ],
+      "targetObject": "6730",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/WoodenHardWalls",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -16.0489,
+        -71.1211,
+        112.921
+      ]
+    },
+    {
+      "index": 182,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0152223976328969,
+        0.01520759891718626,
+        0.8478087782859802,
+        0.6824807524681091
+      ],
+      "targetObject": "6731",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/MovingObjects/GridPushMineshaft",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        8.8505,
+        -7.31824,
+        11.433
+      ]
+    },
+    {
+      "index": 183,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.015339713543653488,
+        0.015157417394220829,
+        0.8641306757926941,
+        0.6822370290756226
+      ],
+      "targetObject": "6732",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/BatHatch/JointHatchMain/BatHatchP1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0112324,
+        0.313947,
+        0.821
+      ]
+    },
+    {
+      "index": 184,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.05485077574849129,
+        0.05479979142546654,
+        0.7255799174308777,
+        0.6025449633598328
+      ],
+      "targetObject": "6733",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/WallPiecesOldVersion (V1.0)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -72.33,
+        74.67,
+        7.44
+      ]
+    },
+    {
+      "index": 185,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0019016294972971082,
+        0.0018424310255795717,
+        0.37965065240859985,
+        0.47938844561576843
+      ],
+      "targetObject": "6735",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ChainCutting/HoldChainAtticWoodenBox",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -43.5876,
+        70.1703,
+        2.36149
+      ]
+    },
+    {
+      "index": 186,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.039614561945199966,
+        0.039612799882888794,
+        0.3258758783340454,
+        0.7008840441703796
+      ],
+      "targetObject": "6739",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/Rails/Cart",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        15.872,
+        0.838,
+        0.0
+      ]
+    },
+    {
+      "index": 187,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.2436169683933258,
+        0.24361692368984222,
+        -0.004139896482229233,
+        0.7595399618148804
+      ],
+      "targetObject": "6740",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/CellarPlace/CellarFloor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.00766281,
+        -0.0135992,
+        -0.1361
+      ]
+    },
+    {
+      "index": 188,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.11686922609806061,
+        0.11687375605106354,
+        0.7515755891799927,
+        0.2422817349433899
+      ],
+      "targetObject": "6741",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/BackyardBabyHome",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -56.3948,
+        4.47765,
+        -111.282
+      ]
+    },
+    {
+      "index": 189,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        -0.0002603831235319376,
+        -0.0003961191978305578,
+        0.38459306955337524,
+        0.4044748842716217
+      ],
+      "targetObject": "6745",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ElectricTrapMainDoor/ElectricStuffMain/HoldChain",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        1.6511,
+        -5.39298,
+        7.16609
+      ]
+    },
+    {
+      "index": 190,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.002658901736140251,
+        0.0031585372053086758,
+        0.3796355128288269,
+        0.46430638432502747
+      ],
+      "targetObject": "6746",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/LabyrinthObjects/LabHHolder",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -81.1076,
+        72.4591,
+        8.78701
+      ]
+    },
+    {
+      "index": 191,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.054758038371801376,
+        0.05410725623369217,
+        0.5964998602867126,
+        0.7070666551589966
+      ],
+      "targetObject": "6747",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit/FurniturePart_01",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.085,
+        0.0746,
+        0.051
+      ]
+    },
+    {
+      "index": 192,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.004021324682980776,
+        0.0032458219211548567,
+        0.37968868017196655,
+        0.4466284513473511
+      ],
+      "targetObject": "6749",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/CamButtonPress/CameraButton",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.000668128,
+        -0.0149392,
+        -0.538227
+      ]
+    },
+    {
+      "index": 193,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.022031422704458237,
+        0.022649798542261124,
+        0.9840348958969116,
+        0.24183416366577148
+      ],
+      "targetObject": "6751",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -13.48,
+        10.594,
+        -1.6
+      ]
+    },
+    {
+      "index": 194,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.008633099496364594,
+        0.00696046557277441,
+        0.3772198557853699,
+        0.9948972463607788
+      ],
+      "targetObject": "6752",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit/CabinetCoverNoFace",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.00639865,
+        0.009145,
+        0.00422003
+      ]
+    },
+    {
+      "index": 195,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0019080648198723793,
+        0.0018141031032428145,
+        0.3796505331993103,
+        0.48256444931030273
+      ],
+      "targetObject": "6756",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ElectricTrapMainDoor/ElectricStuffImpossibleNear",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.003899,
+        0.568484,
+        0.57272
+      ]
+    },
+    {
+      "index": 196,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04761173203587532,
+        0.047643449157476425,
+        0.509605348110199,
+        0.9059471487998962
+      ],
+      "targetObject": "6757",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/RocksDetailing (2)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -150.11,
+        -65.28,
+        121.45
+      ]
+    },
+    {
+      "index": 197,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04436592757701874,
+        0.04435243830084801,
+        0.7597977519035339,
+        0.6597250699996948
+      ],
+      "targetObject": "6760",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/PassageBlock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -108.787,
+        -26.8787,
+        18.8444
+      ]
+    },
+    {
+      "index": 198,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0027177068404853344,
+        0.002940045204013586,
+        0.3796343207359314,
+        0.41773414611816406
+      ],
+      "targetObject": "6762",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCameraPartHold",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.056,
+        -0.306,
+        0.0
+      ]
+    },
+    {
+      "index": 199,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.18577900528907776,
+        0.18577875196933746,
+        0.36705532670021057,
+        0.7227112054824829
+      ],
+      "targetObject": "6763",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        83.2626,
+        40.9046,
+        25.6632
+      ]
+    },
+    {
+      "index": 200,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.09308759868144989,
+        0.09308629482984543,
+        0.8253181576728821,
+        0.5911242365837097
+      ],
+      "targetObject": "6764",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        65.6934,
+        20.0261,
+        -64.4199
+      ]
+    },
+    {
+      "index": 201,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.20373223721981049,
+        0.20372746884822845,
+        0.5672590136528015,
+        0.3244869112968445
+      ],
+      "targetObject": "6767",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/WoodenBuilds",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -60.3714,
+        -26.1227,
+        -49.1122
+      ]
+    },
+    {
+      "index": 202,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.002717700321227312,
+        0.00294003845192492,
+        0.3796343207359314,
+        0.4306428134441376
+      ],
+      "targetObject": "6768",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCameraPartHold",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.056,
+        -0.306,
+        0.0
+      ]
+    },
+    {
+      "index": 203,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.08834505081176758,
+        0.08837676793336868,
+        0.2164921909570694,
+        0.8177345991134644
+      ],
+      "targetObject": "6769",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/RocksDetailing (4)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -107.0,
+        -68.1,
+        193.0
+      ]
+    },
+    {
+      "index": 204,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.08489606529474258,
+        0.08495639264583588,
+        0.915105402469635,
+        0.5953497290611267
+      ],
+      "targetObject": "6771",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/StairMeshes/StairMesh",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -1.74855,
+        14.7162,
+        -8.86482
+      ]
+    },
+    {
+      "index": 205,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.06495694816112518,
+        0.06496569514274597,
+        0.3010742664337158,
+        0.7440404295921326
+      ],
+      "targetObject": "6772",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Sewer/SewerStairs",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0143546,
+        -0.0016866,
+        -0.0051183
+      ]
+    },
+    {
+      "index": 206,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.3375755548477173,
+        0.33757513761520386,
+        0.3601607382297516,
+        0.6743727922439575
+      ],
+      "targetObject": "6774",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseWallsPL1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0555727,
+        -0.0211077,
+        0.050276
+      ]
+    },
+    {
+      "index": 207,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.09317407011985779,
+        0.09316454082727432,
+        0.2358424961566925,
+        0.8981021642684937
+      ],
+      "targetObject": "6777",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseDoorFrames",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.718563,
+        12.3143,
+        64.5042
+      ]
+    },
+    {
+      "index": 208,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.12167196720838547,
+        0.12005310505628586,
+        0.5541961193084717,
+        0.6012399196624756
+      ],
+      "targetObject": "6781",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/Carpets/CarpetObject",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        53.6367,
+        0.224174,
+        32.8535
+      ]
+    },
+    {
+      "index": 209,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01238649059087038,
+        0.012418270111083984,
+        0.8276617527008057,
+        0.9831230044364929
+      ],
+      "targetObject": "6784",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/Lab_PaintingHolder",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        7.83151,
+        61.2029,
+        -51.1824
+      ]
+    },
+    {
+      "index": 210,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.008259053342044353,
+        0.008861543610692024,
+        0.9885680079460144,
+        0.9887085556983948
+      ],
+      "targetObject": "6785",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/Rails/Cart/WheelSpinBack",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.823001,
+        -0.673253,
+        0.0739987
+      ]
+    },
+    {
+      "index": 211,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.05041322112083435,
+        0.05041288211941719,
+        0.8319914937019348,
+        0.6034440994262695
+      ],
+      "targetObject": "6787",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/LabyrinthDoorFrames",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -74.8565,
+        71.1428,
+        7.84382
+      ]
+    },
+    {
+      "index": 212,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01587885618209839,
+        0.015969645231962204,
+        0.36971068382263184,
+        0.7640929222106934
+      ],
+      "targetObject": "6788",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/BatHatch/JointHatchMain/BatHatchP1/JointHatch01/BatHatchP2/JointHatch02/BatHatchP3",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.011999,
+        0.307644,
+        0.821
+      ]
+    },
+    {
+      "index": 213,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.015339725650846958,
+        0.015157429501414299,
+        0.8032607436180115,
+        0.6848055124282837
+      ],
+      "targetObject": "6789",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/BatHatch/JointHatchMain/BatHatchP1/JointHatch01/BatHatchP2",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0117457,
+        0.253404,
+        0.821
+      ]
+    },
+    {
+      "index": 214,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.29294219613075256,
+        0.29294219613075256,
+        0.6804039478302002,
+        0.6944249272346497
+      ],
+      "targetObject": "6790",
+      "targetPrefab": "0",
+      "hierarchyPath": "Details/SewerWater/WaterSewer",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 215,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.020059660077095032,
+        0.020091377198696136,
+        0.700040876865387,
+        0.3060665428638458
+      ],
+      "targetObject": "6791",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/RocksDetailing (5)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -148.28,
+        -70.38,
+        184.55
+      ]
+    },
+    {
+      "index": 216,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.023073436692357063,
+        0.023049963638186455,
+        0.5565394759178162,
+        0.8170874714851379
+      ],
+      "targetObject": "6792",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/WoodenBoxMineshaft",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -28.55,
+        -71.17,
+        130.95
+      ]
+    },
+    {
+      "index": 217,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03218132629990578,
+        0.03218132257461548,
+        0.9677757024765015,
+        8.93223550519906e-05
+      ],
+      "targetObject": "6793",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/BunkerFloor",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        74.78,
+        -11.71,
+        -101.58
+      ]
+    },
+    {
+      "index": 218,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0120115140452981,
+        0.011967265047132969,
+        0.8409813642501831,
+        0.9833246469497681
+      ],
+      "targetObject": "6795",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/WoodenBoxMineshaft/MineshaftBoxLock/WoodenboxLock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 219,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.30795153975486755,
+        0.3079528510570526,
+        0.660620391368866,
+        -0.0004699918790720403
+      ],
+      "targetObject": "6797",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/Labyrinth_Walls",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -13.2556,
+        71.8848,
+        -53.0442
+      ]
+    },
+    {
+      "index": 220,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.013672713190317154,
+        0.013704407960176468,
+        0.8137230277061462,
+        0.9823274612426758
+      ],
+      "targetObject": "6800",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/DirtRemovable",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -128.24,
+        -26.1,
+        22.27
+      ]
+    },
+    {
+      "index": 221,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.010211004875600338,
+        0.010510831139981747,
+        0.9271143674850464,
+        0.9831611514091492
+      ],
+      "targetObject": "6803",
+      "targetPrefab": "0",
+      "hierarchyPath": "Objects/GrenadeBoxes/GrenadeBox/LockedBoxG",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0100181,
+        0.0078972,
+        0.00142506
+      ]
+    },
+    {
+      "index": 222,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04761172831058502,
+        0.04764344543218613,
+        0.509605348110199,
+        0.9488792419433594
+      ],
+      "targetObject": "6805",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/RocksDetailing (1)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -143.8,
+        -68.1,
+        124.83
+      ]
+    },
+    {
+      "index": 223,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0027177019510418177,
+        0.002940040547400713,
+        0.3796343207359314,
+        0.4220370352268219
+      ],
+      "targetObject": "6806",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCameraPartHold",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.056,
+        -0.306,
+        0.0
+      ]
+    },
+    {
+      "index": 224,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.02012590691447258,
+        0.019953465089201927,
+        0.6803486347198486,
+        0.3071978986263275
+      ],
+      "targetObject": "6808",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/FloorPiecePL1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -68.1606,
+        0.146152,
+        -48.2061
+      ]
+    },
+    {
+      "index": 225,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.04638464376330376,
+        0.04636668786406517,
+        0.9309801459312439,
+        0.6034598350524902
+      ],
+      "targetObject": "6810",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/CellarPlace/DoorFramesCellar",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.38811,
+        0.0147218,
+        -0.00934421
+      ]
+    },
+    {
+      "index": 226,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.01653515174984932,
+        0.016558615490794182,
+        0.8914101123809814,
+        0.30753228068351746
+      ],
+      "targetObject": "6811",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/WeaponLocker",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        16.1397,
+        8.48801,
+        -4.71381
+      ]
+    },
+    {
+      "index": 227,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.173568457365036,
+        0.1726280003786087,
+        5.4947115131653845e-05,
+        0.8769177198410034
+      ],
+      "targetObject": "6814",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/Labyrinth_HelicopterPlatform",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        59.3279,
+        67.1467,
+        40.142
+      ]
+    },
+    {
+      "index": 228,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.1337045580148697,
+        0.13369907438755035,
+        0.23532021045684814,
+        0.7638900279998779
+      ],
+      "targetObject": "6816",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/StairHouseLead",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        87.481,
+        29.5691,
+        -50.2304
+      ]
+    },
+    {
+      "index": 229,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.38850992918014526,
+        0.3885118365287781,
+        0.0007324429461732507,
+        0.0007324429461732507
+      ],
+      "targetObject": "6822",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/SandStructure",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -48.4194,
+        -15.3845,
+        16.3084
+      ]
+    },
+    {
+      "index": 230,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.05666142702102661,
+        0.056726958602666855,
+        0.6719029545783997,
+        0.6025063991546631
+      ],
+      "targetObject": "6825",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/FrameEscape",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -156.356,
+        -54.554,
+        157.543
+      ]
+    },
+    {
+      "index": 231,
+      "lightmapIndex": 6,
+      "lightmapST": [
+        0.43841075897216797,
+        0.43547990918159485,
+        0.04714943841099739,
+        0.047160886228084564
+      ],
+      "targetObject": "8112552677378426747",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Granny/BatBloodyRagdoll",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -50.243,
+        -3.669,
+        13.314
+      ]
+    },
+    {
+      "index": 232,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.035805195569992065,
+        0.035806670784950256,
+        0.9610909223556519,
+        0.6604722738265991
+      ],
+      "targetObject": "6827",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -50.166,
+        41.0957,
+        -63.0573
+      ]
+    },
+    {
+      "index": 233,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0148988151922822,
+        0.01487331185489893,
+        0.36973029375076294,
+        0.8132703900337219
+      ],
+      "targetObject": "6830",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/EntranceFrame",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -68.1102,
+        0.00178822,
+        -48.2263
+      ]
+    },
+    {
+      "index": 234,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.3796859383583069,
+        0.3796815872192383,
+        -0.0007507053669542074,
+        0.3850928246974945
+      ],
+      "targetObject": "6833",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Sewer",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -40.3088,
+        -60.2273,
+        6.29674
+      ]
+    },
+    {
+      "index": 235,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.01459885761141777,
+        0.014582295902073383,
+        0.36973628401756287,
+        0.8441449999809265
+      ],
+      "targetObject": "6835",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/NosBed",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -78.4947,
+        -25.31,
+        95.85
+      ]
+    },
+    {
+      "index": 236,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0878809243440628,
+        0.08787456154823303,
+        0.7428041696548462,
+        0.5970488786697388
+      ],
+      "targetObject": "6837",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseFurniture/FurnitureUnit",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -93.3351,
+        72.7178,
+        -5.43259
+      ]
+    },
+    {
+      "index": 237,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.2360929697751999,
+        0.23618072271347046,
+        -0.00018928927602246404,
+        0.6409714818000793
+      ],
+      "targetObject": "6839",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/AtticWalls",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -48.1304,
+        71.7586,
+        -14.6542
+      ]
+    },
+    {
+      "index": 238,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.36967119574546814,
+        0.36941710114479065,
+        -0.0003500722232274711,
+        0.32747918367385864
+      ],
+      "targetObject": "6841",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/FloorPL1",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0555727,
+        -0.134417,
+        -0.974174
+      ]
+    },
+    {
+      "index": 239,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.03895694762468338,
+        0.038717370480298996,
+        0.2968004047870636,
+        0.9660257697105408
+      ],
+      "targetObject": "6842",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/WallPieceBackyard (V0.8)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        18.8341,
+        15.5693,
+        -66.3934
+      ]
+    },
+    {
+      "index": 240,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.024824267253279686,
+        0.02478509396314621,
+        0.5561330914497375,
+        0.7917838096618652
+      ],
+      "targetObject": "6843",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/BackyardBed",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -78.4947,
+        -3.26853,
+        -118.527
+      ]
+    },
+    {
+      "index": 241,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0008966181194409728,
+        0.001087053446099162,
+        0.383423775434494,
+        0.42637699842453003
+      ],
+      "targetObject": "6845",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/DoorHouseAttach",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        87.7352,
+        42.798,
+        -48.1663
+      ]
+    },
+    {
+      "index": 242,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.011926284991204739,
+        0.0119411526247859,
+        0.7605926990509033,
+        0.9833247065544128
+      ],
+      "targetObject": "6846",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/WeaponLocker/WeaponDoorLocker",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0159058,
+        0.0055,
+        0.0308
+      ]
+    },
+    {
+      "index": 243,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.013249914161860943,
+        0.013281609863042831,
+        0.8534221649169922,
+        0.9823596477508545
+      ],
+      "targetObject": "6847",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/DirtRemovable",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        17.5208,
+        -26.1196,
+        91.1822
+      ]
+    },
+    {
+      "index": 244,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.005462976638227701,
+        0.005415709223598242,
+        0.3773925006389618,
+        0.9775882959365845
+      ],
+      "targetObject": "6848",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/SwordIndicateDig (2)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -129.49,
+        -19.02,
+        12.0
+      ]
+    },
+    {
+      "index": 245,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.31539344787597656,
+        0.31539344787597656,
+        0.34563955664634705,
+        -0.0004990568268112838
+      ],
+      "targetObject": "6850",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/HouseWallsPL2",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0555727,
+        29.4284,
+        0.050276
+      ]
+    },
+    {
+      "index": 246,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.002271133242174983,
+        0.002289507770910859,
+        0.3796432614326477,
+        0.4429221451282501
+      ],
+      "targetObject": "6851",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/LabyrinthObjects/LabPictureLock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        25.8053,
+        76.2215,
+        -45.4852
+      ]
+    },
+    {
+      "index": 247,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.19589434564113617,
+        0.19588740170001984,
+        0.7695414423942566,
+        0.3277962803840637
+      ],
+      "targetObject": "6858",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/Bunker",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        65.05,
+        11.6479,
+        -94.8702
+      ]
+    },
+    {
+      "index": 248,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.19116801023483276,
+        0.1911873072385788,
+        0.36703425645828247,
+        0.5313732028007507
+      ],
+      "targetObject": "6859",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Backyard/BackyardHouseCover",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        29.2,
+        0.0502769
+      ]
+    },
+    {
+      "index": 249,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0027177019510418177,
+        0.002940040547400713,
+        0.3796343207359314,
+        0.42633992433547974
+      ],
+      "targetObject": "6860",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/SecuritySystem/SecurityCameras/SecurityCameraPiece/SecurityCameraPartHold",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.056,
+        -0.306,
+        0.0
+      ]
+    },
+    {
+      "index": 250,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.0022711390629410744,
+        0.002289513358846307,
+        0.3796432614326477,
+        0.43926161527633667
+      ],
+      "targetObject": "6862",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/Attic/LabyrinthObjects/LabPictureLock",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        79.1617,
+        76.2215,
+        -11.9263
+      ]
+    },
+    {
+      "index": 251,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        1.0221015214920044,
+        1.0003998279571533,
+        -0.19650979340076447,
+        0.047708116471767426
+      ],
+      "targetObject": "6867",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Sewer/SewerFloorStairs/MeshStairs",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0,
+        0.0416001,
+        -0.0100999
+      ]
+    },
+    {
+      "index": 252,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        1.00055730342865,
+        1.0005780458450317,
+        -0.5308969616889954,
+        -0.011148199439048767
+      ],
+      "targetObject": "6868",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Sewer/SewerStairs",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.0143606,
+        0.00645869,
+        -0.00936247
+      ]
+    },
+    {
+      "index": 253,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        1.0255756378173828,
+        1.0003997087478638,
+        0.13715921342372894,
+        0.16756875813007355
+      ],
+      "targetObject": "6870",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Sewer/SewerFloorStairs/MeshStairs",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.0,
+        -0.073,
+        -0.01067
+      ]
+    },
+    {
+      "index": 254,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        0.00546297337859869,
+        0.005415705963969231,
+        0.3773925006389618,
+        0.9840980172157288
+      ],
+      "targetObject": "6877",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Granny_OmGi-Stuff/SwordIndicateDig (1)",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        18.15,
+        -20.4,
+        79.8
+      ]
+    },
+    {
+      "index": 255,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        1.0057978630065918,
+        0.9998648166656494,
+        -0.6216573119163513,
+        0.9520274996757507
+      ],
+      "targetObject": "6884",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/RadioKitchen",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        51.8013,
+        40.4357,
+        55.4345
+      ]
+    },
+    {
+      "index": 256,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        1.0205862522125244,
+        1.0196702480316162,
+        -0.0007528573623858392,
+        0.34674888849258423
+      ],
+      "targetObject": "6885",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/ElectricTrapMainDoor/ElectricStuffMain",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.002129,
+        0.3277,
+        0.4717
+      ]
+    },
+    {
+      "index": 257,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        1.0003994703292847,
+        1.0005462169647217,
+        0.5380810499191284,
+        -0.16060473024845123
+      ],
+      "targetObject": "6887",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/Sewer/HidingSewer",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        0.00751162,
+        0.00311438,
+        -6.16376e-05
+      ]
+    },
+    {
+      "index": 258,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        1.0004000663757324,
+        1.0004180669784546,
+        -0.2272985875606537,
+        0.6800024509429932
+      ],
+      "targetObject": "6892",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/HouseDesign/House/MainHouse/StairMeshes/StairMesh",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -81.44,
+        -11.78,
+        28.89
+      ]
+    },
+    {
+      "index": 259,
+      "lightmapIndex": 7,
+      "lightmapST": [
+        1.002608299255371,
+        0.9998575448989868,
+        -0.06043479964137077,
+        0.041141945868730545
+      ],
+      "targetObject": "6893",
+      "targetPrefab": "0",
+      "hierarchyPath": "EntireHouse/Grandpa's House/ImportantInteractables/Lab_FuseHolder/FusePlaceMesh",
+      "rendererClass": "MeshRenderer",
+      "localPos": [
+        -0.008,
+        -0.00153,
+        -0.00404
+      ]
+    },
+    {
+      "index": 260,
+      "lightmapIndex": 2,
+      "lightmapST": [
+        0.9975359439849854,
+        0.9980183243751526,
+        0.0019834849517792463,
+        0.0019816006533801556
+      ],
+      "targetObject": "6351823910339115386",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Baby/SlendrinaBaby/Anim/Baby",
+      "rendererClass": "SkinnedMeshRenderer",
+      "localPos": [
+        4.33563e-07,
+        -1.60382e-07,
+        34.2248
+      ]
+    },
+    {
+      "index": 261,
+      "lightmapIndex": 3,
+      "lightmapST": [
+        0.9972196817398071,
+        0.9973425269126892,
+        0.0026574900839477777,
+        0.002657455625012517
+      ],
+      "targetObject": "5623076425619368337",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Granny/GrannyParent/GrannyTest6/Granny",
+      "rendererClass": "SkinnedMeshRenderer",
+      "localPos": [
+        -0.232019,
+        0.0,
+        -0.464037
+      ]
+    },
+    {
+      "index": 262,
+      "lightmapIndex": 5,
+      "lightmapST": [
+        0.9971222877502441,
+        0.9980210065841675,
+        0.0019825114868581295,
+        0.0019790008664131165
+      ],
+      "targetObject": "6586942754134857051",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Grandpa/GranpaParent/GrandpaAnimated/Grandpa",
+      "rendererClass": "SkinnedMeshRenderer",
+      "localPos": [
+        -0.0,
+        0.0,
+        -7.45058e-09
+      ]
+    },
+    {
+      "index": 263,
+      "lightmapIndex": 8,
+      "lightmapST": [
+        0.038399387151002884,
+        0.038404617458581924,
+        0.8050168752670288,
+        0.6604621410369873
+      ],
+      "targetObject": "8893",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/SquidMonster/MonsterParent/Monster/Monster",
+      "rendererClass": "SkinnedMeshRenderer",
+      "localPos": [
+        1.73847e-08,
+        0.00420487,
+        1.78814e-07
+      ]
+    },
+    {
+      "index": 264,
+      "lightmapIndex": 0,
+      "lightmapST": [
+        0.28735876083374023,
+        0.28534135222435,
+        -0.0017997323302552104,
+        0.6746150851249695
+      ],
+      "targetObject": "2961794272369914361",
+      "targetPrefab": "0",
+      "hierarchyPath": "Entities/Nosferatu/NosferatuBatEnemy/NosBatAnimated/NosBody",
+      "rendererClass": "SkinnedMeshRenderer",
+      "localPos": [
+        0.0112618,
+        0.421596,
+        0.013139
+      ]
+    }
+  ]
+}

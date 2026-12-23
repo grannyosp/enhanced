@@ -865,15 +865,15 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: d1bbc083-5519-408c-817e-6cf17b68d8e2
+  cloudProjectId: 
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames:
   - Very Low
   - Low
   - Medium
   - High
-  projectName: Granny Chapter Two PC version
-  organizationId: dennis-1524074
+  projectName: 
+  organizationId: 
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
   hmiLoadingImage: {fileID: 0}
