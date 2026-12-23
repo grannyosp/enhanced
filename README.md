@@ -9,7 +9,7 @@
 
 **Granny 2 OSP Project**
 
-- **[Crowdev](https://github.com/crowdev10) (aka Kelsa, NotSummer, [TinyKino on Reddit](https://youtube.com/@CrowG3IIM ))** serving as Lead Maintainer and Developer, the project is Spearheaded by them.
+- **[Crowdev](https://github.com/crowdev10) ([CrowG3IIM](https://youtube.com/@CrowG3IIM ))** serving as Lead Maintainer and Developer, the project is Spearheaded by them.
 
 - **[FelineGames](https://github.com/felinegamesdeveloper) (aka Kelsa, NotSummer, [NotPays on YouTube](https://www.youtube.com/@NotPays ))** serving as other Lead Programmer and first major Contributor and Maintainer after *FelineGames*.
 
