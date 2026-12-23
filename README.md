@@ -11,7 +11,7 @@
 
 - **[Crowdev](https://github.com/crowdev10) ([CrowG3IIM](https://youtube.com/@CrowG3IIM ))** serving as Lead Maintainer and Developer, the project is Spearheaded by them.
 
-- **[FelineGames](https://github.com/felinegamesdeveloper) (aka Kelsa, NotSummer, [NotPays on YouTube](https://www.youtube.com/@NotPays ))** serving as other Lead Programmer and first major Contributor and Maintainer after *FelineGames*.
+- **[FelineGames](https://github.com/felinegamesdeveloper) (aka Kelsa, NotSummer, [NotPays on YouTube](https://www.youtube.com/@NotPays ))** serving as other Lead Programmer and first major Contributor and Maintainer after *Crowdev10*.
 
 **Granny Chapter Two & Granny 2 Enhanced**
 - DVloper is fully credited for creating the original Granny Chapter Two.
@@ -19,5 +19,5 @@
 
 [![License:](https://img.shields.io/badge/License%202.0-red.svg)](LICENSE)
 [![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-blue)](docs/CONTRIBUTING.md)
-[![GitHub Issues](https://img.shields.io/github/issues/grannyosp/retaliation)](https://github.com/grannyosp/retaliation/issues)
-[![GitHub Discussions](https://img.shields.io/badge/GitHub-Discussions-green)](https://github.com/FelineGames/forge/discussions)
+[![GitHub Issues](https://img.shields.io/github/issues/grannyosp/enhanced)](https://github.com/grannyosp/enhanced/issues)
+[![GitHub Discussions](https://img.shields.io/badge/GitHub-Discussions-green)](https://github.com/grannyosp/enhanced/discussions)
