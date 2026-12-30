@@ -13,6 +13,21 @@ using System.Runtime.CompilerServices;
 // Ported from Annotated-Pseudocode/Escapes.c (Granny 2 Enhanced, IL2CPP x64).
 public partial class Escapes
 {
+		private static void SetActiveSafe(GameObject obj, bool active)
+		{
+			if (obj != null && obj.activeSelf != active)
+				obj.SetActive(active);
+		}
+		private void FadeBlack(float alpha, float duration)
+		{
+			if (Black != null) Black.CrossFadeAlpha(alpha, duration, false);
+			Granny2Enhanced.UI.GameHUDController.Instance?.FadeEndingBlackAlpha(alpha, duration);
+		}
+		private void SetTheEndVisible(bool visible)
+		{
+			SetActiveSafe(TheEndT, visible);
+			Granny2Enhanced.UI.GameHUDController.Instance?.SetTheEndVisible(visible);
+		}
 		public void ElimBody()
 		{
 			Destroy(GameObject.Find("Shotgun(Clone)"));
@@ -23,29 +38,43 @@ public partial class Escapes
 		private void BeginEscape(bool hidePlayer)
 		{
 			if (Granny2Enhanced.UI.GameHUDController.Instance != null) Granny2Enhanced.UI.GameHUDController.Instance.HideForEnding();
-			PauseLogic.enabled = false;
-			GrannyS.SetActive(false);
-			GrandpaS.SetActive(false);
-			BG.GrannyHunting = false;
-			BG.HouseMusic.gameObject.SetActive(false);
-			BG.MusicG.transform.parent = GameOverTurnOff;
-			MobileFPS.GetComponent<CrouchHolder>().enabled = false;
-			MobileFPS.GetComponent<FallingHolder>().enabled = false;
-			MobileFPS fps = MobileFPS.GetComponent<MobileFPS>();
-			fps.AbleToMove = false;
-			fps.isAllowedToMove = false;
-			Ray.enabled = false;
-			Ray.ClearEscapePrompts();
-			SpaceT.SetActive(false);
-			HandHold.SetActive(false);
-			UIElem.SetActive(false);
-			Texts.SetActive(false);
+			if (PauseLogic != null) PauseLogic.enabled = false;
+			SetActiveSafe(GrannyS, false);
+			SetActiveSafe(GrandpaS, false);
+			if (BG != null)
+			{
+				BG.GrannyHunting = false;
+				if (BG.HouseMusic != null) SetActiveSafe(BG.HouseMusic.gameObject, false);
+				if (BG.MusicG != null && GameOverTurnOff != null) BG.MusicG.transform.parent = GameOverTurnOff;
+			}
+			if (MobileFPS != null)
+			{
+				var crouch = MobileFPS.GetComponent<CrouchHolder>();
+				if (crouch != null) crouch.enabled = false;
+				var falling = MobileFPS.GetComponent<FallingHolder>();
+				if (falling != null) falling.enabled = false;
+				MobileFPS fps = MobileFPS.GetComponent<MobileFPS>();
+				if (fps != null)
+				{
+					fps.AbleToMove = false;
+					fps.isAllowedToMove = false;
+				}
+			}
+			if (Ray != null)
+			{
+				Ray.enabled = false;
+				Ray.ClearEscapePrompts();
+			}
+			SetActiveSafe(SpaceT, false);
+			SetActiveSafe(HandHold, false);
+			SetActiveSafe(UIElem, false);
+			SetActiveSafe(Texts, false);
 		}
 		private void FinishEscape()
 		{
-			BloodScreens.SetActive(false);
-			PauseLogic.gameObject.transform.parent = UINew.transform;
-			PS.TimerStopped = true;
+			SetActiveSafe(BloodScreens, false);
+			if (PauseLogic != null && UINew != null) PauseLogic.gameObject.transform.parent = UINew.transform;
+			if (PS != null) PS.TimerStopped = true;
 		}
 		// Achievements shared by every escape plus the escape's own (EX_/IM_ + route).
 		private void Achievements(string route)
@@ -75,28 +104,39 @@ public partial class Escapes
 		// Granny/Grandpa stand at the end spot, frozen in their idle pose, for the ending camera.
 		private void PlaceEnemy(GameObject enemy, Transform spot, bool granny)
 		{
-			if (granny) { GrannyS.SetActive(true); EC.GrannyKilled = false; }
-			else { GrandpaS.SetActive(true); EC.GrandpaKilled = false; }
-			enemy.SetActive(true);
-			enemy.GetComponent<NavMeshAgent>().enabled = false;
+			if (granny) { SetActiveSafe(GrannyS, true); if (EC != null) EC.GrannyKilled = false; }
+			else { SetActiveSafe(GrandpaS, true); if (EC != null) EC.GrandpaKilled = false; }
+			if (enemy == null) return;
+			SetActiveSafe(enemy, true);
+			var agent = enemy.GetComponent<NavMeshAgent>();
+			if (agent != null) agent.enabled = false;
 			if (granny)
 			{
 				AI_Granny ai = enemy.GetComponent<AI_Granny>();
-				ai.EnemyVision.enabled = false;
-				ai.BC.enabled = false;
-				ai.Anim.CrossFade(ai.Idle.name);
-				ai.enabled = false;
+				if (ai != null)
+				{
+					if (ai.EnemyVision != null) ai.EnemyVision.enabled = false;
+					if (ai.BC != null) ai.BC.enabled = false;
+					if (ai.Anim != null && ai.Idle != null) ai.Anim.CrossFade(ai.Idle.name);
+					ai.enabled = false;
+				}
 			}
 			else
 			{
 				AI_Grandpa ai = enemy.GetComponent<AI_Grandpa>();
-				ai.EnemyVision.enabled = false;
-				ai.BC.enabled = false;
-				ai.Anim.CrossFade(ai.Idle.name);
-				ai.enabled = false;
+				if (ai != null)
+				{
+					if (ai.EnemyVision != null) ai.EnemyVision.enabled = false;
+					if (ai.BC != null) ai.BC.enabled = false;
+					if (ai.Anim != null && ai.Idle != null) ai.Anim.CrossFade(ai.Idle.name);
+					ai.enabled = false;
+				}
 			}
-			enemy.transform.position = spot.position;
-			enemy.transform.rotation = spot.rotation;
+			if (spot != null)
+			{
+				enemy.transform.position = spot.position;
+				enemy.transform.rotation = spot.rotation;
+			}
 		}
 		// Coin rewards by difficulty and enemies (more with Slendrina on).
 		public void EscapeCoinsEarn()
@@ -121,9 +161,9 @@ public partial class Escapes
 		{
 			BeginEscape(false);
 			EscapeCoinsEarn();
-			ScreenEffects.NormalSee = false;
-			PauseLogic.gameObject.SetActive(false);
-			Black.CrossFadeAlpha(1f, .1f, false);
+			if (ScreenEffects != null) ScreenEffects.NormalSee = false;
+			if (PauseLogic != null) SetActiveSafe(PauseLogic.gameObject, false);
+			FadeBlack(1f, .1f);
 			StartCoroutine(WaitDoor());
 			ElimBody();
 			FinishEscape();
@@ -133,13 +173,13 @@ public partial class Escapes
 		{
 			BeginEscape(true);
 			EscapeCoinsEarn();
-			MobileFPS.SetActive(false);
-			PlayerInBoat.SetActive(true);
-			MusicBoat.SetActive(true);
-			ScreenEffects.NormalSee = false;
-			PauseLogic.gameObject.SetActive(false);
+			SetActiveSafe(MobileFPS, false);
+			SetActiveSafe(PlayerInBoat, true);
+			SetActiveSafe(MusicBoat, true);
+			if (ScreenEffects != null) ScreenEffects.NormalSee = false;
+			if (PauseLogic != null) SetActiveSafe(PauseLogic.gameObject, false);
 			StartCoroutine(WaitBoat());
-			ManualUI.SetActive(false);
+			SetActiveSafe(ManualUI, false);
 			ElimBody();
 			FinishEscape();
 			Achievements("BOAT");
@@ -148,114 +188,132 @@ public partial class Escapes
 		{
 			BeginEscape(true);
 			EscapeCoinsEarn();
-			MobileFPS.SetActive(false);
-			cameraGoTowardsRoom.SetActive(true);
-			MusicCart.SetActive(true);
-			ScreenEffects.NormalSee = false;
-			PauseLogic.gameObject.SetActive(false);
-			Black.CrossFadeAlpha(0f, 1.2f, false);
+			SetActiveSafe(MobileFPS, false);
+			SetActiveSafe(cameraGoTowardsRoom, true);
+			SetActiveSafe(MusicCart, true);
+			if (ScreenEffects != null) ScreenEffects.NormalSee = false;
+			if (PauseLogic != null) SetActiveSafe(PauseLogic.gameObject, false);
+			FadeBlack(0f, 1.2f);
 			StartCoroutine(WaitCart());
 			PlaceEnemy(Granny, PosGrannyEndCart, true);
-			AI_Nos nos = Nos.GetComponent<AI_Nos>();
-			Nos.SetActive(true);
-			NosElement1.SetActive(false);
-			NosElement2.SetActive(false);
-			NosEyesClose.SetActive(true);
-			nos.StopAllCoroutines();
-			nos.Agent.enabled = false;
-			nos.BC.enabled = false;
-			nos.enabled = false;
-			Nos.transform.SetPositionAndRotation(PosNosEndCart.position, PosNosEndCart.rotation);
-			nos.Anim.Play("Nos_Dead");
+			if (Nos != null)
+			{
+				AI_Nos nos = Nos.GetComponent<AI_Nos>();
+				SetActiveSafe(Nos, true);
+				SetActiveSafe(NosElement1, false);
+				SetActiveSafe(NosElement2, false);
+				SetActiveSafe(NosEyesClose, true);
+				if (nos != null)
+				{
+					nos.StopAllCoroutines();
+					if (nos.Agent != null) nos.Agent.enabled = false;
+					if (nos.BC != null) nos.BC.enabled = false;
+					nos.enabled = false;
+				}
+				if (PosNosEndCart != null)
+					Nos.transform.SetPositionAndRotation(PosNosEndCart.position, PosNosEndCart.rotation);
+				if (nos != null && nos.Anim != null) nos.Anim.Play("Nos_Dead");
+			}
 			if (PlayerPrefs.GetInt("Grandpa") == 1) PlaceEnemy(Grandpa, PosGrandpaEndCart, false);
 			ElimBody();
 			FinishEscape();
-			ManualUI.SetActive(false);
+			SetActiveSafe(ManualUI, false);
 			Achievements("CART");
 		}
 		// The helicopter take-off: the player is already inside.
 		public void InitiateHeli()
 		{
 			BeginEscape(true);
-			MobileFPS.SetActive(false);
-			ScreenEffects.NormalSee = false;
-			PauseLogic.gameObject.SetActive(false);
-			PauseLogic.gameObject.transform.parent = UINew.transform;
-			PS.TimerStopped = true;
-			ManualUI.SetActive(false);
+			SetActiveSafe(MobileFPS, false);
+			if (ScreenEffects != null) ScreenEffects.NormalSee = false;
+			if (PauseLogic != null)
+			{
+				SetActiveSafe(PauseLogic.gameObject, false);
+				if (UINew != null) PauseLogic.gameObject.transform.parent = UINew.transform;
+			}
+			if (PS != null) PS.TimerStopped = true;
+			SetActiveSafe(ManualUI, false);
 		}
 		public void EscapeHelicopter()
 		{
 			BeginEscape(true);
 			EscapeCoinsEarn();
-			MobileFPS.SetActive(false);
-			ScreenEffects.NormalSee = false;
-			PauseLogic.gameObject.SetActive(false);
-			ManualUI.SetActive(false);
+			SetActiveSafe(MobileFPS, false);
+			if (ScreenEffects != null) ScreenEffects.NormalSee = false;
+			if (PauseLogic != null) SetActiveSafe(PauseLogic.gameObject, false);
+			SetActiveSafe(ManualUI, false);
 			PlaceEnemy(Granny, PosGrannyEndHeli, true);
 			PlaceEnemy(Grandpa, PosGrandpaEndHeli, false);
 			StartCoroutine(WaitHeli());
 			ElimBody();
-			PauseLogic.gameObject.transform.parent = UINew.transform;
-			PS.TimerStopped = true;
+			if (PauseLogic != null && UINew != null) PauseLogic.gameObject.transform.parent = UINew.transform;
+			if (PS != null) PS.TimerStopped = true;
 			Achievements("HELI");
 		}
 		private IEnumerator WaitHeli()
 		{
 			yield return new WaitForSeconds(10.5f);
-			Black.CrossFadeAlpha(1f, 1f, false);
+			FadeBlack(1f, 1f);
 			yield return new WaitForSeconds(1f);
-			TheEndT.SetActive(true);
+			SetTheEndVisible(true);
 			yield return new WaitForSeconds(5f);
-			TheEndT.SetActive(false);
+			SetTheEndVisible(false);
 			yield return new WaitForSeconds(2f);
 			SceneManager.LoadScene("Menu");
 		}
 		private IEnumerator WaitBoat()
 		{
 			yield return new WaitForSeconds(1f);
-			DrivingBoat.SetActive(true);
-			BoatAnim.GetComponent<Animation>().Play("BoatGo");
+			SetActiveSafe(DrivingBoat, true);
+			var boatAnim = BoatAnim != null ? BoatAnim.GetComponent<Animation>() : null;
+			if (boatAnim != null) boatAnim.Play("BoatGo");
 			PlaceEnemy(Granny, PosGrannyEndBoat, true);
 			yield return new WaitForSeconds(3.5f);
 			PlaceEnemy(Grandpa, PosGrandpaEndBoat, false);
-			CamEndBoat.SetActive(true);
-			PlayerInBoat.SetActive(false);
+			SetActiveSafe(CamEndBoat, true);
+			SetActiveSafe(PlayerInBoat, false);
 			bool enemies = PlayerPrefs.GetInt("Grandpa") == 1 || PlayerPrefs.GetInt("Granny") == 1;
-			CamEndBoat.GetComponent<Animation>().Play(enemies ? "EndCamera" : "EndCameraPractice");
+			var camBoatAnim = CamEndBoat != null ? CamEndBoat.GetComponent<Animation>() : null;
+			if (camBoatAnim != null) camBoatAnim.Play(enemies ? "EndCamera" : "EndCameraPractice");
 			yield return new WaitForSeconds(2.5f);
-			Squid.Play("EndSpin");
+			if (Squid != null) Squid.Play("EndSpin");
 			yield return new WaitForSeconds(3f);
-			Black.CrossFadeAlpha(1f, 1f, false);
+			FadeBlack(1f, 1f);
 			yield return new WaitForSeconds(1.8f);
-			TheEndT.SetActive(true);
+			SetTheEndVisible(true);
 			yield return new WaitForSeconds(3f);
-			TheEndT.SetActive(false);
+			SetTheEndVisible(false);
 			yield return new WaitForSeconds(2f);
 			SceneManager.LoadScene("Menu");
 		}
 		private IEnumerator WaitCart()
 		{
 			yield return new WaitForSeconds(8.5f);
-			AI_Granny granny = Granny.GetComponent<AI_Granny>();
-			granny.Anim.CrossFade("CartInitiate");
+			AI_Granny granny = Granny != null ? Granny.GetComponent<AI_Granny>() : null;
+			if (granny != null && granny.Anim != null) granny.Anim.CrossFade("CartInitiate");
 			yield return new WaitForSeconds(.7f);
-			granny.Anim.Play("CartEnding");
-			cameraGoTowardsRoom.SetActive(false);
+			if (granny != null && granny.Anim != null) granny.Anim.Play("CartEnding");
+			SetActiveSafe(cameraGoTowardsRoom, false);
 			yield return new WaitForSeconds(3.5f);
-			granny.Anim.CrossFade(granny.Idle.name);
-			granny.enabled = false;
-			Granny.transform.position = PosGrannyEndCart2.position;
-			Granny.transform.rotation = PosGrannyEndCart2.rotation;
-			cameraBahindGranny.SetActive(true);
+			if (granny != null)
+			{
+				if (granny.Anim != null && granny.Idle != null) granny.Anim.CrossFade(granny.Idle.name);
+				granny.enabled = false;
+			}
+			if (Granny != null && PosGrannyEndCart2 != null)
+			{
+				Granny.transform.position = PosGrannyEndCart2.position;
+				Granny.transform.rotation = PosGrannyEndCart2.rotation;
+			}
+			SetActiveSafe(cameraBahindGranny, true);
 			yield return new WaitForSeconds(6.5f);
-			Black.CrossFadeAlpha(1f, 1f, false);
+			FadeBlack(1f, 1f);
 			yield return new WaitForSeconds(1.4f);
-			LaughterGrannyCart.SetActive(true);
+			SetActiveSafe(LaughterGrannyCart, true);
 			yield return new WaitForSeconds(.5f);
-			TheEndT.SetActive(true);
+			SetTheEndVisible(true);
 			yield return new WaitForSeconds(3f);
-			TheEndT.SetActive(false);
+			SetTheEndVisible(false);
 			yield return new WaitForSeconds(2f);
 			SceneManager.LoadScene("Menu");
 		}
@@ -266,6 +324,6 @@ public partial class Escapes
 		}
 		public void BlackFade()
 		{
-			Black.CrossFadeAlpha(1f, .5f, false);
+			FadeBlack(1f, .5f);
 		}
 }

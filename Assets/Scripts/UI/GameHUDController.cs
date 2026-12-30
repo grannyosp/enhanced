@@ -100,6 +100,14 @@ namespace Granny2Enhanced.UI
         private float _bloodScreenAlpha;
         private bool _manualBlackAlpha;
         private float _manualBlackAlphaValue = 1f;
+        private float _endingBlackAlpha;
+        private float _endingBlackTarget;
+        private float _endingBlackSpeed;
+        private float _gameOverTextAlpha;
+        private float _gameOverTextTarget;
+        private float _gameOverTextSpeed;
+        private bool _endingBloodVisible;
+        private bool _theEndVisible;
 
         [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
         private static void AutoInstall()
@@ -931,6 +939,11 @@ namespace Granny2Enhanced.UI
 
         private void SyncBlackAndBanners()
         {
+            if (_endingBlackSpeed > 0f)
+                _endingBlackAlpha = Mathf.MoveTowards(_endingBlackAlpha, _endingBlackTarget, _endingBlackSpeed * Time.unscaledDeltaTime);
+            if (_gameOverTextSpeed > 0f)
+                _gameOverTextAlpha = Mathf.MoveTowards(_gameOverTextAlpha, _gameOverTextTarget, _gameOverTextSpeed * Time.unscaledDeltaTime);
+
             if (_daysRef != null)
             {
                 if (_daysRef.ActiveDayBanner > 0 && _daysRef.ValueFade > 0.005f)
@@ -951,23 +964,28 @@ namespace Granny2Enhanced.UI
                 }
             }
 
-            if (_gameoversRef != null && _gameoversRef.TextEnd != null && _gameoversRef.TextEnd.activeSelf)
+            float legacyGameOverAlpha = 0f;
+            bool legacyGameOverActive = _gameoversRef != null && _gameoversRef.TextEnd != null && _gameoversRef.TextEnd.activeSelf;
+            if (legacyGameOverActive)
             {
-                SetVisible(_gameOverText, true);
-                SetVisible(_bloodScreenEnd, IsImageVisible(_screenEffectsRef?.BloodScreenGameover));
                 var goImg = _gameoversRef.TextEnd.GetComponent<UnityEngine.UI.Image>();
-                if (goImg != null && _gameOverText != null)
-                    _gameOverText.style.opacity = Mathf.Clamp01(goImg.color.a * goImg.canvasRenderer.GetAlpha());
+                legacyGameOverAlpha = goImg != null ? Mathf.Clamp01(goImg.color.a * goImg.canvasRenderer.GetAlpha()) : 1f;
             }
+            float gameOverAlpha = Mathf.Max(_gameOverTextAlpha, legacyGameOverAlpha);
+            bool showGameOverText = gameOverAlpha > 0.005f;
+            SetVisible(_gameOverText, showGameOverText);
+            if (_gameOverText != null && showGameOverText)
+                _gameOverText.style.opacity = Mathf.Clamp01(gameOverAlpha);
 
-            if (_escapesRef != null && _escapesRef.TheEndT != null && _escapesRef.TheEndT.activeSelf)
-            {
-                SetVisible(_theEndText, true);
-            }
+            bool showEndBlood = _endingBloodVisible || (_screenEffectsRef != null && IsImageVisible(_screenEffectsRef.BloodScreenGameover));
+            SetVisible(_bloodScreenEnd, showEndBlood);
+
+            bool showTheEnd = _theEndVisible || (_escapesRef != null && _escapesRef.TheEndT != null && _escapesRef.TheEndT.activeSelf);
+            SetVisible(_theEndText, showTheEnd);
 
             if (_blackEnd != null)
             {
-                float blackAlpha = 0f;
+                float blackAlpha = _endingBlackAlpha;
                 if (_gameoversRef != null && IsImageVisible(_gameoversRef.Black))
                     blackAlpha = Mathf.Max(blackAlpha, _gameoversRef.Black.color.a * _gameoversRef.Black.canvasRenderer.GetAlpha());
                 if (_escapesRef != null && IsImageVisible(_escapesRef.Black))
@@ -975,6 +993,14 @@ namespace Granny2Enhanced.UI
                 SetVisible(_blackEnd, blackAlpha > 0.01f);
                 if (blackAlpha > 0.01f)
                     _blackEnd.style.opacity = Mathf.Clamp01(blackAlpha);
+            }
+
+            if (_endingHidden)
+            {
+                _blackEnd?.BringToFront();
+                _bloodScreenEnd?.BringToFront();
+                _gameOverText?.BringToFront();
+                _theEndText?.BringToFront();
             }
         }
 
@@ -1234,19 +1260,69 @@ namespace Granny2Enhanced.UI
             InputAssetManager.Instance.ClearTouchState();
         }
 
+        public void SetEndingBlackAlpha(float alpha)
+        {
+            _endingBlackAlpha = Mathf.Clamp01(alpha);
+            _endingBlackTarget = _endingBlackAlpha;
+            _endingBlackSpeed = 0f;
+            if (_endingBlackAlpha > 0.01f)
+                HideForEnding();
+        }
+
+        public void FadeEndingBlackAlpha(float alpha, float duration)
+        {
+            _endingBlackTarget = Mathf.Clamp01(alpha);
+            _endingBlackSpeed = duration > 0.001f ? Mathf.Abs(_endingBlackTarget - _endingBlackAlpha) / duration : 1000f;
+            if (_endingBlackSpeed <= 0f)
+                _endingBlackAlpha = _endingBlackTarget;
+            if (_endingBlackTarget > 0.01f || _endingBlackAlpha > 0.01f)
+                HideForEnding();
+        }
+
+        public void SetTheEndVisible(bool visible)
+        {
+            _theEndVisible = visible;
+            if (visible)
+                HideForEnding();
+        }
+
+        public void SetGameOverTextAlpha(float alpha)
+        {
+            _gameOverTextAlpha = Mathf.Clamp01(alpha);
+            _gameOverTextTarget = _gameOverTextAlpha;
+            _gameOverTextSpeed = 0f;
+            if (_gameOverTextAlpha > 0.005f)
+                HideForEnding();
+        }
+
+        public void FadeGameOverTextAlpha(float alpha, float duration)
+        {
+            _gameOverTextTarget = Mathf.Clamp01(alpha);
+            _gameOverTextSpeed = duration > 0.001f ? Mathf.Abs(_gameOverTextTarget - _gameOverTextAlpha) / duration : 1000f;
+            if (_gameOverTextSpeed <= 0f)
+                _gameOverTextAlpha = _gameOverTextTarget;
+        }
+
+        public void SetEndingBloodVisible(bool visible)
+        {
+            _endingBloodVisible = visible;
+            if (visible)
+                HideForEnding();
+        }
+
         public void ShowGameOver()
         {
             HideForEnding();
-            SetVisible(_blackEnd, true);
-            SetVisible(_bloodScreenEnd, true);
-            SetVisible(_gameOverText, true);
+            SetEndingBlackAlpha(1f);
+            SetEndingBloodVisible(true);
+            SetGameOverTextAlpha(1f);
         }
 
         public void ShowTheEnd()
         {
             HideForEnding();
-            SetVisible(_blackEnd, true);
-            SetVisible(_theEndText, true);
+            SetEndingBlackAlpha(1f);
+            SetTheEndVisible(true);
         }
 
         public void RefreshGameInfoLabels()

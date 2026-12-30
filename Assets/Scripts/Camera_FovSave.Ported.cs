@@ -12,15 +12,13 @@ public partial class Camera_FovSave
 {
 	private void Start()
 	{
-		int fov = PlayerPrefs.GetInt("FOV");
-		if (fov >= 0 && fov <= 7)
+		var cam = GetComponent<Camera>();
+		if (cam != null)
 		{
-			GetComponent<Camera>().fieldOfView = 60f + 5f * fov;
+			cam.fieldOfView = GameSettingsKeys.GetFovDegrees();
+			if (!GameSettingsKeys.GetBool(GameSettingsKeys.OcclusionCulling, false))
+				cam.useOcclusionCulling = false;
 		}
 		UnityEngine.Object.Destroy(GetComponent<Camera_FovSave>());
-		if (PlayerPrefs.GetInt("OcclusionCullingOP") == 0)
-		{
-			GetComponent<Camera>().useOcclusionCulling = false;
-		}
 	}
 }

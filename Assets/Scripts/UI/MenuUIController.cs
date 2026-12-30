@@ -408,12 +408,18 @@ namespace Granny2Enhanced.UI
                 _optVisualsNM.RegisterValueChangedCallback(evt => _optNM?.SetValueWithoutNotify(evt.newValue));
             BindIntToggle(_optVsync, GameSettingsKeys.VSync);
             BindIntToggle(_optLimping, GameSettingsKeys.LimpingEnabled);
+            BindIntToggle(_optRealtimeLights, GameSettingsKeys.EffectRealtimeLights, true);
+            BindIntToggle(_optImageEffects, GameSettingsKeys.EffectImageEffects, true);
             BindIntToggle(_optColorGrading, GameSettingsKeys.EffectColorGrading);
             BindIntToggle(_optMotionBlur, GameSettingsKeys.EffectMotionBlur);
             BindIntToggle(_optDOF, GameSettingsKeys.EffectDepthOfField);
             BindIntToggle(_optChaseEffect, GameSettingsKeys.EffectChase);
             BindIntToggle(_optAO, GameSettingsKeys.EffectAmbientOcclusion);
+            BindIntToggle(_optBloom, GameSettingsKeys.EffectBloom);
             BindIntToggle(_optOcclu, GameSettingsKeys.OcclusionCulling);
+            if (_optImageEffects != null)
+                _optImageEffects.RegisterValueChangedCallback(_ => RefreshImageEffectToggleStates());
+            RefreshImageEffectToggleStates();
 
             if (_fovSlider != null)
             {
@@ -518,8 +524,22 @@ namespace Granny2Enhanced.UI
             {
                 PlayerPrefs.SetInt(prefKey, evt.newValue ? 1 : 0);
                 PlayerPrefs.Save();
+                if (IsRenderEffectKey(prefKey))
+                    URPRenderHelpers.ApplyAllSavedRenderSettings(resetChaseIntensity: true);
                 _mainMenuRef?.OnClickSound();
             });
+        }
+
+        private static bool IsRenderEffectKey(string prefKey)
+        {
+            return prefKey == GameSettingsKeys.EffectImageEffects ||
+                   prefKey == GameSettingsKeys.EffectColorGrading ||
+                   prefKey == GameSettingsKeys.EffectMotionBlur ||
+                   prefKey == GameSettingsKeys.EffectDepthOfField ||
+                   prefKey == GameSettingsKeys.EffectChase ||
+                   prefKey == GameSettingsKeys.EffectAmbientOcclusion ||
+                   prefKey == GameSettingsKeys.EffectBloom ||
+                   prefKey == GameSettingsKeys.EffectRealtimeLights;
         }
 
         private void OpenShop()
@@ -672,6 +692,18 @@ namespace Granny2Enhanced.UI
         {
             if (_optVisualsNM != null)
                 _optVisualsNM.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.NightmareMode, 0) == 1);
+            if (_optVsync != null) _optVsync.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.VSync, 0) == 1);
+            if (_optLimping != null) _optLimping.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.LimpingEnabled, 0) == 1);
+            if (_optRealtimeLights != null) _optRealtimeLights.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectRealtimeLights, 1) == 1);
+            if (_optImageEffects != null) _optImageEffects.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectImageEffects, 1) == 1);
+            if (_optColorGrading != null) _optColorGrading.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectColorGrading, 0) == 1);
+            if (_optMotionBlur != null) _optMotionBlur.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectMotionBlur, 0) == 1);
+            if (_optDOF != null) _optDOF.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectDepthOfField, 0) == 1);
+            if (_optChaseEffect != null) _optChaseEffect.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectChase, 0) == 1);
+            if (_optAO != null) _optAO.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectAmbientOcclusion, 0) == 1);
+            if (_optBloom != null) _optBloom.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.EffectBloom, 0) == 1);
+            if (_optOcclu != null) _optOcclu.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.OcclusionCulling, 0) == 1);
+            RefreshImageEffectToggleStates();
             if (_fovSlider != null)
             {
                 int v = PlayerPrefs.GetInt(GameSettingsKeys.FOV, 1);
@@ -691,6 +723,17 @@ namespace Granny2Enhanced.UI
                 _outlineSlider.SetValueWithoutNotify(o);
                 if (_outlineText != null) _outlineText.text = $"Outlines ({o})";
             }
+        }
+
+        private void RefreshImageEffectToggleStates()
+        {
+            bool master = PlayerPrefs.GetInt(GameSettingsKeys.EffectImageEffects, 1) == 1;
+            _optColorGrading?.SetEnabled(master);
+            _optMotionBlur?.SetEnabled(master);
+            _optDOF?.SetEnabled(master);
+            _optChaseEffect?.SetEnabled(master);
+            _optAO?.SetEnabled(master);
+            _optBloom?.SetEnabled(master);
         }
 
         private void UpdateDifficultyText(int d)

@@ -26,10 +26,15 @@ public partial class DoorEnd
 		// which case they are just arriving by car), each holding their chosen weapon.
 		private void Start()
 		{
-			if (P && P.TryGet(out CA))
+			if (P)
 			{
-				CA.intensity.overrideState = true;
-				CA.intensity.value = 0;
+				URPRenderHelpers.PrepareProfile(P);
+				URPRenderHelpers.ApplyImageEffects(P, resetChaseIntensity: true);
+				if (P.TryGet(out CA))
+				{
+					CA.intensity.overrideState = true;
+					CA.intensity.value = 0;
+				}
 			}
 			Black.CrossFadeAlpha(0f, 1f, false);
 			bool grandpa = PlayerPrefs.GetInt("Grandpa") == 1, granny = PlayerPrefs.GetInt("Granny") == 1;

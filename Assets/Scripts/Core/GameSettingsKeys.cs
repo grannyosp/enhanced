@@ -44,6 +44,8 @@ public static class GameSettingsKeys
     public const string EffectDepthOfField = "EFFECT_DOF";
     public const string EffectMotionBlur = "EFFECT_MB";
     public const string EffectBloom = "EFFECT_BLOOM";
+    public const string EffectImageEffects = "EFFECT_IMG";
+    public const string EffectRealtimeLights = "EFFECT_RTLIGHTS";
 
     // Economy & Shop Unlocks
     public const string Coins = "Coins";                      // Stored as float in Enhanced
