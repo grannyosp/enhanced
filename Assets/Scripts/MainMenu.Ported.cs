@@ -14,7 +14,7 @@ using UnityEngine.Rendering.Universal;
 
 // Ported from Annotated-Pseudocode/MainMenu.c (Granny 2 Enhanced, IL2CPP x64).
 public partial class MainMenu
-{
+	{
 		public MainMenu() { normalCGSaturation = 15f; normalCGContrast = -15f; grittyCGSaturation = -35f; grittyCGContrast = -30f; }
 		private bool preferencesDirty;
 		private bool loading;
@@ -35,6 +35,9 @@ public partial class MainMenu
 			Cursor.lockState = CursorLockMode.None;
 #endif
 			SetObject(Cam, true);
+			URPRenderHelpers.PrepareProfile(Profile);
+			URPRenderHelpers.PrepareProfile(Profile2);
+			URPRenderHelpers.PrepareProfile(Profile3);
 			if (Profile)
 			{
 				Profile.TryGet(out MB); Profile.TryGet(out CA);
@@ -53,19 +56,19 @@ public partial class MainMenu
 			// First launch defaults.
 			if (PlayerPrefs.GetInt("NewPlayerJoin") == 0)
 			{
-				foreach (string key in new[] { "NewPlayerJoin", "Diff", "Granny", "Grandpa", "Music", "FOV", "Limping", "RandomSeed" }) Store(key, 1);
+				foreach (string key in new[] { "NewPlayerJoin", "Diff", "Granny", "Grandpa", "Music", "FOV", "Limping", "RandomSeed", GameSettingsKeys.EffectImageEffects, GameSettingsKeys.EffectRealtimeLights }) Store(key, 1);
 				Store("FlashL", 0); Store("Quality", 3); Store("SlendrinaEnemy", 0); Store("Extras", 0);
-				PlayerPrefs.SetString("PrimaryInt_KEY", "E"); PlayerPrefs.SetString("SecondaryInt_KEY", "F");
+				PlayerPrefs.SetString("PrimaryInt_KEY", "R"); PlayerPrefs.SetString("SecondaryInt_KEY", "F");
 				PlayerPrefs.SetString("Dropping_KEY", "Space"); PlayerPrefs.SetString("Crouch_KEY", "C"); PlayerPrefs.SetString("WP_KEY", "Mouse0");
 			}
 			if (PlayerPrefs.GetInt("NewPlayerJoinVC") == 0) { Store("NewPlayerJoinVC", 1); Store("CURVERSION", 2); }
-			if (B) B.active = false;
 			// Slendrina can only be picked once she has been unlocked.
 			if (Slendrina && PlayerPrefs.GetInt("SlendrinaUnlock") == 1) Slendrina.gameObject.SetActive(true);
 			savedToggles = new (Toggle, string)[] {
 				(NM, "Textures"), (Smooth, "SmoothM"), (Limping, "Limping"), (Slendrina, "SlendrinaEnemy"),
 				(Vsync, "V"), (Music, "Music"), (ExTraps, "MoreTraps"), (Extras, "Extras"), (MotionBlur, "EFFECT_MB"),
 				(DepthOfField, "EFFECT_DOF"), (ChaseEffect, "EFFECT_CC"), (AmbientOcclusion, "EFFECT_AMB"),
+				(Bloom, GameSettingsKeys.EffectBloom), (ImageEff, GameSettingsKeys.EffectImageEffects),
 				(FlashLight, "FlashLightIsOn"), (Occlus, "OcclusionCullingOP"), (ColorGrading, "ColorGrade"),
 				(Seed, "FlashL"), (GrannyWP, "GrannyWP"), (GrandpaWP, "GrandpaWP"),
 				(Granny, "Granny"), (Grandpa, "Grandpa"), (Dark, "Dark"), (ExtraLocks, "EL") };
@@ -158,7 +161,8 @@ public partial class MainMenu
 			int quality = Mathf.Clamp(uiToolkitActive ? PlayerPrefs.GetInt("Quality", 3) : Value(Quality, 3), 0, Mathf.Max(0, QualitySettings.names.Length - 1));
 			string[] qualityNames = { "very low", "low", "medium", "high" };
 			if (Quality_Text && quality < qualityNames.Length) Quality_Text.text = "Texture quality (" + qualityNames[quality] + ")";
-			bool aoOn = uiToolkitActive ? PlayerPrefs.GetInt("EFFECT_AMB", 0) == 1 : On(AmbientOcclusion);
+			bool masterEffects = uiToolkitActive ? GameSettingsKeys.GetBool(GameSettingsKeys.EffectImageEffects, true) : (ImageEff ? On(ImageEff) : GameSettingsKeys.GetBool(GameSettingsKeys.EffectImageEffects, true));
+			bool aoOn = masterEffects && (uiToolkitActive ? PlayerPrefs.GetInt("EFFECT_AMB", 0) == 1 : On(AmbientOcclusion));
 			if (quality != appliedQuality) { QualitySettings.SetQualityLevel(quality); appliedQuality = quality; URPRenderHelpers.SetSSAOEnabled(aoOn); }
 #if !UNITY_ANDROID
 			QualitySettings.vSyncCount = (uiToolkitActive ? PlayerPrefs.GetInt("V", 0) == 1 : On(Vsync)) ? 1 : 0;
@@ -175,19 +179,11 @@ public partial class MainMenu
 			SetObject(MusicG, musicOn);
 			bool flashOn = uiToolkitActive ? PlayerPrefs.GetInt("FlashLightIsOn", 0) == 1 : On(FlashLight);
 			SetObject(FlashLightObject, flashOn);
-			if (DOF) DOF.active = uiToolkitActive ? PlayerPrefs.GetInt("EFFECT_DOF", 0) == 1 : On(DepthOfField);
-			if (CA) CA.active = uiToolkitActive ? PlayerPrefs.GetInt("EFFECT_CC", 0) == 1 : On(ChaseEffect);
 			URPRenderHelpers.SetSSAOEnabled(aoOn);
-			if (MB) MB.active = uiToolkitActive ? PlayerPrefs.GetInt("EFFECT_MB", 0) == 1 : On(MotionBlur);
-			// Color grading toggles between the normal and the gritty look.
-			bool gritty = uiToolkitActive ? PlayerPrefs.GetInt("ColorGrade", 0) == 1 : On(ColorGrading);
-			foreach (ColorAdjustments grading in new[] { CG, CG2, CG3 })
+			URPRenderHelpers.ApplyRealtimeLights(GameSettingsKeys.GetBool(GameSettingsKeys.EffectRealtimeLights, true));
+			foreach (VolumeProfile profile in new[] { Profile, Profile2, Profile3 })
 			{
-				if (!grading) continue;
-				grading.saturation.overrideState = true;
-				grading.contrast.overrideState = true;
-				grading.saturation.value = gritty ? grittyCGSaturation : normalCGSaturation;
-				grading.contrast.value = gritty ? grittyCGContrast : normalCGContrast;
+				URPRenderHelpers.ApplyImageEffects(profile, resetChaseIntensity: true, normalCGSaturation, normalCGContrast, grittyCGSaturation, grittyCGContrast);
 			}
 			string[] versions = { "0.8", "1.0", "1.1" };
 			if (Ver_Text && version >= 0 && version < versions.Length) Ver_Text.text = "Game Version (" + versions[version] + ")";

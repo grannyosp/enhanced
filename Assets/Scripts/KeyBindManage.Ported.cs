@@ -35,11 +35,11 @@ public partial class KeyBindManage
 		}
 		if (PickRay != null)
 		{
-			PickRay.MainInteract = GameSettingsKeys.GetKeyCode(BindingKeys[0], KeyCode.E);
+			PickRay.MainInteract = GameSettingsKeys.GetKeyCode(BindingKeys[0], KeyCode.R);
 			PickRay.DropKey = GameSettingsKeys.GetKeyCode(BindingKeys[2], KeyCode.Space);
 			PickRay.ShootKey = GameSettingsKeys.GetKeyCode(BindingKeys[4], KeyCode.Mouse0);
 		}
-		if (DoorRay != null) DoorRay.InteractKey = GameSettingsKeys.GetKeyCode(BindingKeys[0], KeyCode.E);
+		if (DoorRay != null) DoorRay.InteractKey = GameSettingsKeys.GetKeyCode(BindingKeys[0], KeyCode.R);
 		if (BearRay != null) BearRay.KeyInteract = GameSettingsKeys.GetKeyCode(BindingKeys[1], KeyCode.F);
 		if (CrouchHolder != null) CrouchHolder.CrouchKey = GameSettingsKeys.GetKeyCode(BindingKeys[3], KeyCode.C);
 	}
@@ -48,12 +48,12 @@ public partial class KeyBindManage
 	{
 		return slot switch
 		{
-			0 => "E",
+			0 => "R",
 			1 => "F",
 			2 => "Space",
 			3 => "C",
 			4 => "LMB",
-			_ => "E"
+			_ => "R"
 		};
 	}
 

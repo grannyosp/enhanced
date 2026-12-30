@@ -456,7 +456,7 @@ public partial class Days
 		}
 		private void CamFOVReset()
 		{
-			int fov = PlayerPrefs.GetInt("FOV");
-			if (fov >= 0 && fov <= 7) CamN.GetComponent<Camera>().fieldOfView = 60f + 5f * fov;
+			var cam = CamN != null ? CamN.GetComponent<Camera>() : null;
+			if (cam != null) cam.fieldOfView = GameSettingsKeys.GetFovDegrees();
 		}
 }

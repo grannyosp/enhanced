@@ -146,6 +146,7 @@ public class PlayerLook : MonoBehaviour
     private void UpdateFov()
     {
         if (playerCamera == null) return;
+        baseFov = GameSettingsKeys.GetFovDegrees();
         float targetFov = baseFov;
         if (playerStatus != null && playerStatus.ScreenEffects != null && playerStatus.ScreenEffects.NormalSee)
             targetFov = baseFov + chaseFovDelta;

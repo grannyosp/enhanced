@@ -107,8 +107,6 @@
             <ui:Toggle name="Option_Limping" label="Limping" value="true" class="osp-toggle" style="position: absolute; left: 1000px; top: 445px;"/>
             <ui:Toggle name="Option_RealtimeLights" label="Real-time Lights" value="true" class="osp-toggle" style="position: absolute; left: 1320px; top: 445px;"/>
             <ui:VisualElement picking-mode="Ignore" class="divider-horizontal"/>
-            <ui:Label text="Image Effects" picking-mode="Ignore" class="osp-label" style="position: absolute; top: 675px; left: 0; right: 0; font-size: 50px;"/>
-            <ui:Toggle name="Option_ImageEffects" label="Image effects" value="true" class="osp-toggle" style="position: absolute; left: 60px; top: 800px;"/>
             <ui:Toggle name="Option_ColorGrading" label="Color Grading" value="true" class="osp-toggle" style="position: absolute; left: 265px; top: 800px;"/>
             <ui:Toggle name="Option_MotionBlur" label="Motion Blur" value="false" class="osp-toggle" style="position: absolute; left: 505px; top: 800px;"/>
             <ui:Toggle name="Option_DOF" label="Depth Of Field" value="false" class="osp-toggle" style="position: absolute; left: 735px; top: 800px;"/>

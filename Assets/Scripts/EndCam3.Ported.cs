@@ -13,22 +13,23 @@ public partial class EndCam3
 {
 		public void BloodSc()
 		{
-			BloodScreen.SetActive(true);
+			if (BloodScreen != null) BloodScreen.SetActive(true);
+			Granny2Enhanced.UI.GameHUDController.Instance?.SetEndingBloodVisible(true);
 		}
 		public void Fade()
 		{
-			GO.Fadin = true;
+			if (GO != null) GO.Fadin = true;
 		}
 		public void FadeOut()
 		{
-			GO.Fadin = false;
+			if (GO != null) GO.Fadin = false;
 		}
 		public void Send()
 		{
-			GO.StartCoroutine(GO.EndOver());
+			if (GO != null) GO.EndProcess();
 		}
 		public void GrandpaNoisy()
 		{
-			GrandpaVoice.SetActive(true);
+			if (GrandpaVoice != null) GrandpaVoice.SetActive(true);
 		}
 }

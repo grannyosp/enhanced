@@ -13,41 +13,42 @@ public partial class EndCam4
 {
 		private void Start()
 		{
-			Electrocuted.SetActive(false);
-			GridOpen.SetActive(false);
-			GridClosed.SetActive(true);
+			if (Electrocuted != null) Electrocuted.SetActive(false);
+			if (GridOpen != null) GridOpen.SetActive(false);
+			if (GridClosed != null) GridClosed.SetActive(true);
 		}
 		public void BloodSc()
 		{
-			BloodScreen.SetActive(true);
+			if (BloodScreen != null) BloodScreen.SetActive(true);
+			Granny2Enhanced.UI.GameHUDController.Instance?.SetEndingBloodVisible(true);
 		}
 		public void Fade()
 		{
-			GO.Fadin = true;
+			if (GO != null) GO.Fadin = true;
 		}
 		public void FadeOut()
 		{
-			GO.Fadin = false;
+			if (GO != null) GO.Fadin = false;
 		}
 		public void Send()
 		{
-			GO.StartCoroutine(GO.EndOver());
+			if (GO != null) GO.EndProcess();
 		}
 		public void GrandpaNoisy()
 		{
-			GrandpaVoice.SetActive(true);
+			if (GrandpaVoice != null) GrandpaVoice.SetActive(true);
 		}
 		public void GrannyNoisy()
 		{
-			GrannyVoice.SetActive(true);
+			if (GrannyVoice != null) GrannyVoice.SetActive(true);
 		}
 		public void BatNoisy()
 		{
-			BatHitCeiling.SetActive(true);
+			if (BatHitCeiling != null) BatHitCeiling.SetActive(true);
 		}
 		public void InShock()
 		{
-			Electrocuted.SetActive(true);
-			SmokeInitiate.SetActive(true);
+			if (Electrocuted != null) Electrocuted.SetActive(true);
+			if (SmokeInitiate != null) SmokeInitiate.SetActive(true);
 		}
 }

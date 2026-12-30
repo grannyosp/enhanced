@@ -17,23 +17,29 @@ using UnityEngine.Rendering.Universal;
 public partial class ScreenEffects
 {
 		private Coroutine _hurtRoutine;
+		private bool _chaseEffectEnabled;
 
 		public ScreenEffects() { SpeedFadeUp = 1.5f; SpeedFadeDown = .5f; SpeedGo = .1f; SpeedAppear = 1.5f; Max1 = .8f; Max2 = .4f; }
 		private void Start()
 		{
+			_chaseEffectEnabled = GameSettingsKeys.GetBool(GameSettingsKeys.EffectImageEffects, true)
+				&& GameSettingsKeys.GetBool(GameSettingsKeys.EffectChase, false);
 			if (!Profile) return;
+			URPRenderHelpers.PrepareProfile(Profile);
 			Profile.TryGet(out CA);
 			Profile.TryGet(out V);
+			URPRenderHelpers.ApplyImageEffects(Profile, resetChaseIntensity: false);
 		}
 		private void Update()
 		{
 			if (CA)
 			{
+				CA.active = _chaseEffectEnabled;
 				CA.intensity.overrideState = true;
-				CA.intensity.value = Scare1;
+				CA.intensity.value = _chaseEffectEnabled ? Scare1 : 0f;
 			}
 			// Chromatic aberration while an enemy is seen (NormalSee).
-			if (!NormalSee) { if (Scare1 > 0f) Scare1 = Mathf.Max(0f, Scare1 - Time.deltaTime * SpeedGo); }
+			if (!_chaseEffectEnabled || !NormalSee) { if (Scare1 > 0f) Scare1 = Mathf.Max(0f, Scare1 - Time.deltaTime * SpeedGo); }
 			else if (Scare1 < Max1) Scare1 = Mathf.Min(Max1, Scare1 + Time.deltaTime * SpeedAppear);
 
 			// Blood overlay while hurt (clamped 0..1; drives UI Toolkit directly, legacy Image optional).
