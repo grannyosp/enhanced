@@ -102,6 +102,7 @@
                 <ui:Label name="Quality_Text" text="Texture quality (high)" picking-mode="Ignore" class="osp-label slider-caption"/>
                 <ui:Slider name="QualitySlider" low-value="0" high-value="3" value="2" class="osp-slider"/>
             </ui:VisualElement>
+            <ui:Toggle name="Option_ShowFPS" label="Show FPS" value="false" class="osp-toggle" style="position: absolute; left: 150px; top: 445px;"/>
             <ui:Toggle name="Option_VisualsNM" label="Nightmare" value="false" class="osp-toggle" style="position: absolute; left: 375px; top: 445px;"/>
             <ui:Toggle name="Option_Vsync" label="V-Sync" value="true" class="osp-toggle" style="position: absolute; left: 690px; top: 445px;"/>
             <ui:Toggle name="Option_Limping" label="Limping" value="true" class="osp-toggle" style="position: absolute; left: 1000px; top: 445px;"/>

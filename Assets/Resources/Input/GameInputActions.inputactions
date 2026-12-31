@@ -37,6 +37,16 @@
                     "priority": 0
                 },
                 {
+                    "name": "Hide",
+                    "type": "Button",
+                    "id": "86900360-c0d8-460f-8383-080c05b6f65a",
+                    "expectedControlType": "Button",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
                     "name": "SecondaryInteract",
                     "type": "Button",
                     "id": "16a8b35d-03d0-4f13-a0a2-6ec7569c425f",
@@ -279,6 +289,28 @@
                     "processors": "",
                     "groups": ";Gamepad",
                     "action": "PrimaryInteract",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "85fdf98c-6148-4501-94b1-d717859ff0a1",
+                    "path": "<Keyboard>/r",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "Hide",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a78a4b49-43a5-4411-a56f-b9636eae1f57",
+                    "path": "<Gamepad>/buttonWest",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Gamepad",
+                    "action": "Hide",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },

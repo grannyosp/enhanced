@@ -21,7 +21,7 @@ public partial class Heliide
 		private bool ConsumeHideRequest()
 		{
 			if (hideRequested) { hideRequested = false; return true; }
-			if (Granny2Enhanced.Input.InputAssetManager.Instance.PrimaryInteractPressed) return true;
+			if (Granny2Enhanced.Input.InputAssetManager.Instance.HidePressed) return true;
 			return false;
 		}
 		// Hiding inside the helicopter (touch button to get in/out).

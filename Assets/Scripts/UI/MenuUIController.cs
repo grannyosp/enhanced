@@ -41,7 +41,7 @@ namespace Granny2Enhanced.UI
         private Slider _outlineSlider, _fovSlider, _qualitySlider;
         private Label _outlineText, _fovText, _qualityText, _visualsTooltip;
         private VisualElement _outlinePreview;
-        private Toggle _optFog, _optVisualsNM, _optVsync, _optLimping, _optRealtimeLights, _optImageEffects;
+        private Toggle _optFog, _optShowFps, _optVisualsNM, _optVsync, _optLimping, _optRealtimeLights, _optImageEffects;
         private Toggle _optColorGrading, _optMotionBlur, _optDOF, _optChaseEffect, _optAO, _optBloom, _optOcclu;
 
         // Shop / Achievements / Gacha
@@ -390,6 +390,7 @@ namespace Granny2Enhanced.UI
             _outlinePreview = _root.Q<VisualElement>("OutlinePreview");
 
             _optFog = _root.Q<Toggle>("Option_Fog");
+            _optShowFps = _root.Q<Toggle>("Option_ShowFPS");
             _optVisualsNM = _root.Q<Toggle>("Option_VisualsNM");
             _optVsync = _root.Q<Toggle>("Option_Vsync");
             _optLimping = _root.Q<Toggle>("Option_Limping");
@@ -403,6 +404,7 @@ namespace Granny2Enhanced.UI
             _optBloom = _root.Q<Toggle>("Option_Bloom");
             _optOcclu = _root.Q<Toggle>("Option_Occlu");
 
+            BindIntToggle(_optShowFps, GameSettingsKeys.ShowFPS);
             BindIntToggle(_optVisualsNM, GameSettingsKeys.NightmareMode, false);
             if (_optVisualsNM != null)
                 _optVisualsNM.RegisterValueChangedCallback(evt => _optNM?.SetValueWithoutNotify(evt.newValue));
@@ -690,6 +692,8 @@ namespace Granny2Enhanced.UI
 
         private void RefreshVisualsUI()
         {
+            if (_optShowFps != null)
+                _optShowFps.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.ShowFPS, 0) == 1);
             if (_optVisualsNM != null)
                 _optVisualsNM.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.NightmareMode, 0) == 1);
             if (_optVsync != null) _optVsync.SetValueWithoutNotify(PlayerPrefs.GetInt(GameSettingsKeys.VSync, 0) == 1);

@@ -33,6 +33,7 @@ public static class GameSettingsKeys
     public const string GameTimer = "GameTimer";              // 1=Shown, 0=Hidden
 
     // Visuals & URP Post-Processing Options
+    public const string ShowFPS = "ShowFPS";                  // 1=Shown, 0=Hidden
     public const string VSync = "V";                          // 1=On, 0=Off
     public const string Quality = "Quality";                  // 0=Low, 1=Medium, 2=High, 3=Ultra
     public const string FOV = "FOV";                          // 0..7 index (60..95) or float FOV
