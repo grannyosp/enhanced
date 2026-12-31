@@ -49,6 +49,7 @@ namespace Granny2Enhanced.Input
         public InputAction MoveAction { get; private set; }
         public InputAction LookAction { get; private set; }
         public InputAction PrimaryInteractAction { get; private set; }
+        public InputAction HideAction { get; private set; }
         public InputAction SecondaryInteractAction { get; private set; }
         public InputAction DropAction { get; private set; }
         public InputAction CrouchAction { get; private set; }
@@ -163,6 +164,13 @@ namespace Granny2Enhanced.Input
             _touchPrimaryHeld;
 #endif
 
+        public bool HidePressed =>
+#if ENABLE_INPUT_SYSTEM
+            HideAction != null && HideAction.WasPressedThisFrame();
+#else
+            false;
+#endif
+
         public bool SecondaryInteractPressed =>
 #if ENABLE_INPUT_SYSTEM
             (SecondaryInteractAction != null && SecondaryInteractAction.WasPressedThisFrame()) || _frameTouchSecondaryPress;
@@ -274,6 +282,13 @@ namespace Granny2Enhanced.Input
         public bool PrimaryInteractHeld =>
 #if ENABLE_INPUT_SYSTEM
             PrimaryInteractAction != null && PrimaryInteractAction.IsPressed();
+#else
+            false;
+#endif
+
+        public bool HidePressed =>
+#if ENABLE_INPUT_SYSTEM
+            HideAction != null && HideAction.WasPressedThisFrame();
 #else
             false;
 #endif
@@ -641,6 +656,7 @@ namespace Granny2Enhanced.Input
                 MoveAction = _playerMap.FindAction("Move", false);
                 LookAction = _playerMap.FindAction("Look", false);
                 PrimaryInteractAction = _playerMap.FindAction("PrimaryInteract", false);
+                HideAction = _playerMap.FindAction("Hide", false);
                 SecondaryInteractAction = _playerMap.FindAction("SecondaryInteract", false);
                 DropAction = _playerMap.FindAction("Drop", false);
                 CrouchAction = _playerMap.FindAction("Crouch", false);
@@ -882,6 +898,8 @@ namespace Granny2Enhanced.Input
             look.AddBinding("<Gamepad>/rightStick", processors: "scaleVector2(x=2.5,y=2.5)", groups: "Gamepad");
 
             player.AddAction("PrimaryInteract", InputActionType.Button, "<Keyboard>/e", groups: KeyboardMouseGroup)
+                .AddBinding("<Gamepad>/buttonWest", groups: "Gamepad");
+            player.AddAction("Hide", InputActionType.Button, "<Keyboard>/r", groups: KeyboardMouseGroup)
                 .AddBinding("<Gamepad>/buttonWest", groups: "Gamepad");
             player.AddAction("SecondaryInteract", InputActionType.Button, "<Keyboard>/f", groups: KeyboardMouseGroup)
                 .AddBinding("<Gamepad>/buttonNorth", groups: "Gamepad");

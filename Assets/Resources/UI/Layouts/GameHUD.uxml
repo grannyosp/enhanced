@@ -97,6 +97,9 @@
             </ui:VisualElement>
         </ui:VisualElement>
 
+        <!-- FPS Counter (independent of MainUIElements so it stays visible while hiding/transitioning) -->
+        <ui:Label name="FpsCounter" text="FPS  0" class="osp-label fps-counter hidden" picking-mode="Ignore" />
+
         <!-- UI-Texts -->
         <ui:VisualElement name="UITexts" class="hud-layer" picking-mode="Ignore">
             <ui:Label name="GrannyGoneManage" text="" class="osp-label gone-text-granny hidden" picking-mode="Ignore" />
@@ -145,7 +148,10 @@
                 <ui:Label text="Options" class="osp-label" style="font-size: 48px; margin-bottom: 14px;" />
                 <ui:Label text="B = Skip Waking up Animation&#10;V = Game Information" class="osp-label" style="font-size: 14px; color: rgb(144, 144, 144); position: absolute; left: 22px; top: 34px; -unity-text-align: upper-left; white-space: normal;" />
 
-                <ui:Toggle name="PauseMusicT" label="Music" value="true" class="osp-toggle" style="margin-bottom: 16px;" />
+                <ui:VisualElement style="flex-direction: row; align-items: flex-start; justify-content: center; margin-bottom: 16px;">
+                    <ui:Toggle name="PauseMusicT" label="Music" value="true" class="osp-toggle" style="margin-right: 24px;" />
+                    <ui:Toggle name="PauseShowFpsT" label="Show FPS" value="false" class="osp-toggle" />
+                </ui:VisualElement>
 
                 <ui:Label text="Sensitivity" class="osp-label" style="font-size: 26px; margin-bottom: 4px;" />
                 <ui:Slider name="PauseSensitivity" low-value="0.1" high-value="8" value="2" class="osp-slider" style="width: 220px; margin-bottom: 16px;" />

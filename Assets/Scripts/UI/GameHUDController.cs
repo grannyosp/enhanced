@@ -16,6 +16,7 @@ namespace Granny2Enhanced.UI
 
         private const float TouchLookScale = 0.12f;
         private const float BaseJoystickMaxRadius = 92f;
+        private const float FpsUpdateInterval = 0.25f;
 
         private VisualElement _root;
         private VisualElement _mainUI;
@@ -24,7 +25,7 @@ namespace Granny2Enhanced.UI
         private VisualElement _daysUITexts;
         private VisualElement[] _dayBanners;
 
-        private Label _timerLabel, _dropHint, _grannyGoneText, _grandpaGoneText, _itemHighlightText, _needHintText;
+        private Label _fpsLabel, _timerLabel, _dropHint, _grannyGoneText, _grandpaGoneText, _itemHighlightText, _needHintText;
         private VisualElement _crosshair, _doorHighlight, _othersHighlight, _climbHighlight;
         private VisualElement _removeBearTrap, _bearTrapFill;
         private VisualElement _digDirtAction, _digProgressFill;
@@ -38,7 +39,7 @@ namespace Granny2Enhanced.UI
 
         // Pause & Keybind & Modals
         private VisualElement _pauseMenu, _gameInfoOverlay, _keybindMenu, _areYouSureQuit, _areYouSureRestart;
-        private Toggle _pauseMusicToggle;
+        private Toggle _pauseMusicToggle, _pauseShowFpsToggle;
         private Slider _pauseSensSlider, _pauseVolSlider;
         private Label _statDiff, _statGranny, _statGrandpa, _statSlendrina, _statPreset, _statExtras;
         private Label _vStatDiff, _vStatGranny, _vStatGrandpa, _vStatSlendrina, _vStatPreset, _vStatExtras;
@@ -71,6 +72,8 @@ namespace Granny2Enhanced.UI
         private float _joystickMaxRadius = BaseJoystickMaxRadius;
         private bool? _lastCrouchedIconState;
         private FontAsset _corsivaFontAsset;
+        private float _fpsElapsed;
+        private int _fpsFrames;
 
         // Scene Gameplay References (auto-discovered)
         private Paused _pausedRef;
@@ -279,6 +282,7 @@ namespace Granny2Enhanced.UI
                 _root.Q<VisualElement>("DayBanner5")
             };
 
+            _fpsLabel = _root.Q<Label>("FpsCounter");
             _timerLabel = _root.Q<Label>("TimerGame");
             _dropHint = _root.Q<Label>("DropObjectAction");
             _grannyGoneText = _root.Q<Label>("GrannyGoneManage");
@@ -339,6 +343,7 @@ namespace Granny2Enhanced.UI
             _areYouSureRestart = _root.Q<VisualElement>("AreYouSureUIRES");
 
             _pauseMusicToggle = _root.Q<Toggle>("PauseMusicT");
+            _pauseShowFpsToggle = _root.Q<Toggle>("PauseShowFpsT");
             _pauseSensSlider = _root.Q<Slider>("PauseSensitivity");
             _pauseVolSlider = _root.Q<Slider>("PauseVolume");
 
@@ -366,6 +371,16 @@ namespace Granny2Enhanced.UI
                 _pauseMusicToggle.RegisterValueChangedCallback(evt =>
                 {
                     GameSettingsKeys.SetBool(GameSettingsKeys.MusicEnabled, evt.newValue);
+                    PlayerPrefs.Save();
+                    _pausedRef?.ClickSound?.Play();
+                });
+            }
+            if (_pauseShowFpsToggle != null)
+            {
+                _pauseShowFpsToggle.SetValueWithoutNotify(GameSettingsKeys.GetBool(GameSettingsKeys.ShowFPS, false));
+                _pauseShowFpsToggle.RegisterValueChangedCallback(evt =>
+                {
+                    GameSettingsKeys.SetBool(GameSettingsKeys.ShowFPS, evt.newValue);
                     PlayerPrefs.Save();
                     _pausedRef?.ClickSound?.Play();
                 });
@@ -498,6 +513,7 @@ namespace Granny2Enhanced.UI
             }
 
             ApplyCorsivaFont();
+            _fpsLabel?.AddToClassList("fps-counter--mobile");
             _timerLabel?.AddToClassList("timer-label--mobile");
             ApplyMobileReticleRing(_doorHighlight);
             ApplyMobileReticleRing(_othersHighlight);
@@ -769,6 +785,7 @@ namespace Granny2Enhanced.UI
         {
             if (!_bound) return;
             CacheSceneRefs();
+            UpdateFpsCounter();
 
             if (InputAssetManager.Instance.ToggleGameInfoPressed && !Paused.IsPaused)
             {
@@ -796,6 +813,24 @@ namespace Granny2Enhanced.UI
             SyncBlackAndBanners();
             SyncHUDState();
             SyncTouchHUD();
+        }
+
+        private void UpdateFpsCounter()
+        {
+            _fpsFrames++;
+            _fpsElapsed += Time.unscaledDeltaTime;
+            if (_fpsElapsed >= FpsUpdateInterval)
+            {
+                if (_fpsLabel != null)
+                    _fpsLabel.text = $"FPS  {Mathf.RoundToInt(_fpsFrames / _fpsElapsed)}";
+                _fpsFrames = 0;
+                _fpsElapsed = 0f;
+            }
+
+            bool showFps = PlayerPrefs.GetInt(GameSettingsKeys.ShowFPS, 0) == 1;
+            SetVisible(_fpsLabel, showFps && !_endingHidden);
+            _pauseShowFpsToggle?.SetValueWithoutNotify(showFps);
+            _timerLabel?.EnableInClassList("timer-label--with-fps", showFps);
         }
 
         private void CacheSceneRefs()
