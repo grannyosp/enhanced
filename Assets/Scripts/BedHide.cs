@@ -53,7 +53,7 @@ public class BedHide : MonoBehaviour
 	private bool ConsumeHideRequest()
 	{
 		if (hideRequested) { hideRequested = false; return true; }
-		if (Granny2Enhanced.Input.InputAssetManager.Instance.PrimaryInteractPressed) return true;
+		if (Granny2Enhanced.Input.InputAssetManager.Instance.HidePressed) return true;
 		return false;
 	}
 	private void Update()
