@@ -102,23 +102,13 @@
                 <ui:Label name="Quality_Text" text="Texture quality (high)" picking-mode="Ignore" class="osp-label slider-caption"/>
                 <ui:Slider name="QualitySlider" low-value="0" high-value="3" value="2" class="osp-slider"/>
             </ui:VisualElement>
-<<<<<<< Updated upstream
-=======
-<<<<<<< HEAD
             <ui:VisualElement picking-mode="Ignore" class="visuals-toggle-row visuals-toggle-row-top">
+                <ui:Toggle name="Option_ShowFPS" label="Show FPS" value="false" class="osp-toggle"/>
                 <ui:Toggle name="Option_VisualsNM" label="Nightmare" value="false" class="osp-toggle"/>
                 <ui:Toggle name="Option_Vsync" label="V-Sync" value="true" class="osp-toggle"/>
                 <ui:Toggle name="Option_Limping" label="Limping" value="true" class="osp-toggle"/>
                 <ui:Toggle name="Option_RealtimeLights" label="Real-time Lights" value="true" class="osp-toggle"/>
             </ui:VisualElement>
-=======
->>>>>>> Stashed changes
-            <ui:Toggle name="Option_ShowFPS" label="Show FPS" value="false" class="osp-toggle" style="position: absolute; left: 150px; top: 445px;"/>
-            <ui:Toggle name="Option_VisualsNM" label="Nightmare" value="false" class="osp-toggle" style="position: absolute; left: 375px; top: 445px;"/>
-            <ui:Toggle name="Option_Vsync" label="V-Sync" value="true" class="osp-toggle" style="position: absolute; left: 690px; top: 445px;"/>
-            <ui:Toggle name="Option_Limping" label="Limping" value="true" class="osp-toggle" style="position: absolute; left: 1000px; top: 445px;"/>
-            <ui:Toggle name="Option_RealtimeLights" label="Real-time Lights" value="true" class="osp-toggle" style="position: absolute; left: 1320px; top: 445px;"/>
->>>>>>> 951862ed5e990e3c5e266e1a2216fdb59a4faade
             <ui:VisualElement picking-mode="Ignore" class="divider-horizontal"/>
             <ui:VisualElement picking-mode="Ignore" class="visuals-toggle-row visuals-toggle-row-bottom">
                 <ui:Toggle name="Option_ColorGrading" label="Color Grading" value="true" class="osp-toggle"/>
