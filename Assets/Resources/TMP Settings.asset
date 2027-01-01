@@ -39,6 +39,6 @@ MonoBehaviour:
   m_defaultColorGradientPresetsPath: Color Gradient Presets/
   m_defaultStyleSheet: {fileID: 11400000, guid: 9afa2619a15a4b349a838235d273d6f0, type: 2}
   m_StyleSheetsResourcePath:
-  m_leadingCharacters: {fileID: 4900000, guid: 40f3434419cb06b47a028024084865bc, type: 3}
-  m_followingCharacters: {fileID: 4900000, guid: 82eeb71879d417f45b04967aa7b9b0bc, type: 3}
+  m_leadingCharacters: {fileID: 4900000, guid: d82c1b31c7e74239bff1220585707d2b, type: 3}
+  m_followingCharacters: {fileID: 4900000, guid: fade42e8bc714b018fac513c043d323b, type: 3}
   m_UseModernHangulLineBreakingRules: 0

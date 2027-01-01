@@ -1,7 +1,14 @@
 using System.Collections.Generic;
 using UnityEngine;
+using System;
+using System.Collections;
+using System.Linq;
+using TMPro;
+using UnityEngine.AI;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
-public partial class ItemSeedData : MonoBehaviour
+public class ItemSeedData : MonoBehaviour
 {
 	public string itemName;
 	public bool assignedToSpot;
@@ -9,4 +16,6 @@ public partial class ItemSeedData : MonoBehaviour
 	[Range(1f, 4f)]
 	public int category;
 	public List<string> containedItems;
+
+		public ItemSeedData() { category = 3; containedItems = new List<string>(); }
 }

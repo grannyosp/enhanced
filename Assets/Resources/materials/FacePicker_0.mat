@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: FacePicker
-  m_Shader: {fileID: 4800000, guid: 43f5507310cd637469ad454ecf8fce61, type: 3}
+  m_Shader: {fileID: 4800000, guid: fe3f774323d133946a977288e09f9c86, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

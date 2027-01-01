@@ -12,37 +12,37 @@ public static class BakedLightmapRestoreTool
     [Serializable]
     private class JsonRoot
     {
-        public string sceneGuid;
-        public string scenePath;
-        public string sourceVersion;
-        public int lightmapsMode;
-        public float[] ambientProbeSH;
-        public JsonLightmap[] lightmaps;
-        public JsonRenderer[] renderers;
+        public string sceneGuid = null;
+        public string scenePath = null;
+        public string sourceVersion = null;
+        public int lightmapsMode = 0;
+        public float[] ambientProbeSH = null;
+        public JsonLightmap[] lightmaps = null;
+        public JsonRenderer[] renderers = null;
     }
 
     [Serializable]
     private class JsonLightmap
     {
-        public string colorGuid;
-        public string colorPath;
-        public string dirGuid;
-        public string dirPath;
-        public string shadowGuid;
-        public string shadowPath;
+        public string colorGuid = null;
+        public string colorPath = null;
+        public string dirGuid = null;
+        public string dirPath = null;
+        public string shadowGuid = null;
+        public string shadowPath = null;
     }
 
     [Serializable]
     private class JsonRenderer
     {
-        public int index;
-        public int lightmapIndex;
-        public float[] lightmapST;
-        public float[] localPos;
-        public string targetObject;
-        public string targetPrefab;
-        public string hierarchyPath;
-        public string rendererClass;
+        public int index = 0;
+        public int lightmapIndex = 0;
+        public float[] lightmapST = null;
+        public float[] localPos = null;
+        public string targetObject = null;
+        public string targetPrefab = null;
+        public string hierarchyPath = null;
+        public string rendererClass = null;
     }
 
     [MenuItem("Tools/G2E Restoration/Link 6000.3 LightingData to Scene.unity")]

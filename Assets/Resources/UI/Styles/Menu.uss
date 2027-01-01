@@ -50,11 +50,10 @@
 /* Logo */
 .logo-container {
     position: absolute;
-    left: 50%;
-    top: 52px;
-    width: 920px;
-    height: 540px;
-    margin-left: -460px;
+    right: 36px;
+    top: 56px;
+    width: 700px;
+    height: 420px;
     align-items: center;
     justify-content: center;
 }
@@ -70,7 +69,8 @@
 
 .logo-title {
     position: absolute;
-    width: 820px;
+    top: 0px;
+    width: 690px;
     height: 360px;
     background-image: url("project://database/Assets/Sprite/GrannyText.asset");
     -unity-background-scale-mode: scale-to-fit;
@@ -78,8 +78,8 @@
 
 .menu-root .logo-evolved {
     position: absolute;
-    bottom: 24px;
-    font-size: 68px;
+    bottom: 16px;
+    font-size: 56px;
     color: rgb(255, 255, 0);
     -unity-text-align: middle-center;
 }
@@ -339,6 +339,32 @@
     top: 660px;
     height: 4px;
     background-color: rgba(255, 255, 255, 0.8);
+}
+
+.visuals-toggle-row {
+    position: absolute;
+    left: 140px;
+    right: 140px;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-evenly;
+}
+
+.visuals-toggle-row-top {
+    top: 475px;
+}
+
+.visuals-toggle-row-bottom {
+    left: 72px;
+    right: 72px;
+    top: 785px;
+    justify-content: space-between;
+}
+
+.visuals-toggle-row-bottom .osp-toggle .unity-toggle__label,
+.visuals-toggle-row-bottom .osp-toggle .unity-base-field__label {
+    font-size: 24px;
+    min-width: 0;
 }
 
 .visuals-btn {

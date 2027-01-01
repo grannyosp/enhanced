@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: LiberationSans SDF - Soft Mask
-  m_Shader: {fileID: 4800000, guid: 68f2474d6651e9c4189400180a4ac9bc, type: 3}
+  m_Shader: {fileID: 4800000, guid: b1bcdcaf70f8fa446b4477c03737807b, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

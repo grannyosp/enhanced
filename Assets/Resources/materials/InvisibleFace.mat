@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: InvisibleFace
-  m_Shader: {fileID: 4800000, guid: d9eeab1c9680b4e43bd1c7e08611f608, type: 3}
+  m_Shader: {fileID: 4800000, guid: adf9f732a9564cf46b163afe2f5b5e16, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

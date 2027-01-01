@@ -102,7 +102,7 @@ MonoBehaviour:
     fontStyleModifier: 0
     renderMode: 4165
     includeFontFeatures: 0
-  m_SourceFontFile: {fileID: 12800000, guid: ca7ebb9ed5edd5c43b5469c74d1796a5, type: 3}
+  m_SourceFontFile: {fileID: 12800000, guid: 8175f406cff6a224583160096e4595a8, type: 3}
   m_SourceFontFilePath: 
   m_AtlasPopulationMode: 1
   InternalDynamicOS: 0

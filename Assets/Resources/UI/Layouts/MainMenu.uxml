@@ -9,8 +9,8 @@
         </ui:VisualElement>
         <ui:VisualElement name="FirstPart" picking-mode="Ignore" class="menu-layer">
             <ui:Label name="VersionNumber" text="v2.10" picking-mode="Ignore" class="osp-label version-label"/>
-            <ui:Button name="PlayB" text="PLAY" class="play-btn osp-text-btn"/>
-            <ui:Button name="QuitB" text="QUIT" class="quit-btn osp-text-btn"/>
+            <ui:Button name="PlayB" text="Play" class="play-btn osp-text-btn"/>
+            <ui:Button name="QuitB" text="Quit" class="quit-btn osp-text-btn"/>
             <ui:Button name="ShopB" text="SHOP" class="osp-outline-btn shop-btn"/>
             <ui:Button name="Pro" text="ACHIEVEMENTS" class="osp-outline-btn achievements-btn"/>
             <ui:Label name="GameJoltName" text="Guest" picking-mode="Ignore" class="osp-label gj-name-label"/>
@@ -102,21 +102,35 @@
                 <ui:Label name="Quality_Text" text="Texture quality (high)" picking-mode="Ignore" class="osp-label slider-caption"/>
                 <ui:Slider name="QualitySlider" low-value="0" high-value="3" value="2" class="osp-slider"/>
             </ui:VisualElement>
+<<<<<<< Updated upstream
+=======
+<<<<<<< HEAD
+            <ui:VisualElement picking-mode="Ignore" class="visuals-toggle-row visuals-toggle-row-top">
+                <ui:Toggle name="Option_VisualsNM" label="Nightmare" value="false" class="osp-toggle"/>
+                <ui:Toggle name="Option_Vsync" label="V-Sync" value="true" class="osp-toggle"/>
+                <ui:Toggle name="Option_Limping" label="Limping" value="true" class="osp-toggle"/>
+                <ui:Toggle name="Option_RealtimeLights" label="Real-time Lights" value="true" class="osp-toggle"/>
+            </ui:VisualElement>
+=======
+>>>>>>> Stashed changes
             <ui:Toggle name="Option_ShowFPS" label="Show FPS" value="false" class="osp-toggle" style="position: absolute; left: 150px; top: 445px;"/>
             <ui:Toggle name="Option_VisualsNM" label="Nightmare" value="false" class="osp-toggle" style="position: absolute; left: 375px; top: 445px;"/>
             <ui:Toggle name="Option_Vsync" label="V-Sync" value="true" class="osp-toggle" style="position: absolute; left: 690px; top: 445px;"/>
             <ui:Toggle name="Option_Limping" label="Limping" value="true" class="osp-toggle" style="position: absolute; left: 1000px; top: 445px;"/>
             <ui:Toggle name="Option_RealtimeLights" label="Real-time Lights" value="true" class="osp-toggle" style="position: absolute; left: 1320px; top: 445px;"/>
+>>>>>>> 951862ed5e990e3c5e266e1a2216fdb59a4faade
             <ui:VisualElement picking-mode="Ignore" class="divider-horizontal"/>
-            <ui:Toggle name="Option_ColorGrading" label="Color Grading" value="true" class="osp-toggle" style="position: absolute; left: 265px; top: 800px;"/>
-            <ui:Toggle name="Option_MotionBlur" label="Motion Blur" value="false" class="osp-toggle" style="position: absolute; left: 505px; top: 800px;"/>
-            <ui:Toggle name="Option_DOF" label="Depth Of Field" value="false" class="osp-toggle" style="position: absolute; left: 735px; top: 800px;"/>
-            <ui:Toggle name="Option_ChaseEffect" label="Chase Effect" value="true" class="osp-toggle" style="position: absolute; left: 970px; top: 800px;"/>
-            <ui:Toggle name="Option_AmbientOcc" label="Ambient Occlusion" value="true" class="osp-toggle" style="position: absolute; left: 1185px; top: 800px;"/>
-            <ui:Toggle name="Option_Bloom" label="Bloom" value="false" class="osp-toggle" style="position: absolute; left: 1445px; top: 800px;"/>
-            <ui:VisualElement style="position: absolute; left: 1615px; top: 800px; flex-direction: row; align-items: flex-end;">
-                <ui:Toggle name="Option_Occlu" label="Occlusion Culling" value="true" class="osp-toggle"/>
-                <ui:Label name="WarnOcclu" text="(?)" class="osp-label warn-icon"/>
+            <ui:VisualElement picking-mode="Ignore" class="visuals-toggle-row visuals-toggle-row-bottom">
+                <ui:Toggle name="Option_ColorGrading" label="Color Grading" value="true" class="osp-toggle"/>
+                <ui:Toggle name="Option_MotionBlur" label="Motion Blur" value="false" class="osp-toggle"/>
+                <ui:Toggle name="Option_DOF" label="Depth Of Field" value="false" class="osp-toggle"/>
+                <ui:Toggle name="Option_ChaseEffect" label="Chase Effect" value="true" class="osp-toggle"/>
+                <ui:Toggle name="Option_AmbientOcc" label="Ambient Occlusion" value="true" class="osp-toggle"/>
+                <ui:Toggle name="Option_Bloom" label="Bloom" value="false" class="osp-toggle"/>
+                <ui:VisualElement picking-mode="Ignore" style="flex-direction: row; align-items: flex-end;">
+                    <ui:Toggle name="Option_Occlu" label="Occlusion Culling" value="true" class="osp-toggle"/>
+                    <ui:Label name="WarnOcclu" text="(?)" class="osp-label warn-icon"/>
+                </ui:VisualElement>
             </ui:VisualElement>
             <ui:Label name="VisualsTooltip" text="" picking-mode="Ignore" class="osp-label hover-tooltip-box hidden"/>
         </ui:VisualElement>

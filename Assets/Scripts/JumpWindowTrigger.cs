@@ -1,7 +1,28 @@
 using UnityEngine;
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.Linq;
+using TMPro;
+using UnityEngine.AI;
+using UnityEngine.SceneManagement;
+using UnityEngine.UI;
 
-public partial class JumpWindowTrigger : MonoBehaviour
+public class JumpWindowTrigger : MonoBehaviour
 {
 	public bool PlayerNear;
 	public GameObject Player;
+
+		private void Update()
+		{
+			if (!Player.activeSelf) PlayerNear = false;
+		}
+		private void OnTriggerStay(Collider other)
+		{
+			if (other.gameObject.tag == "Player") PlayerNear = true;
+		}
+		private void OnTriggerExit(Collider other)
+		{
+			if (other.gameObject.tag == "Player") PlayerNear = false;
+		}
 }

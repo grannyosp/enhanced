@@ -164,16 +164,16 @@ namespace ProjectTools
                 return 0;
 
             int cleared = 0;
-            int propertyCount = ShaderUtil.GetPropertyCount(shader);
+            int propertyCount = shader.GetPropertyCount();
 
             Undo.RecordObject(mat, "Remove Normal Maps");
 
             for (int i = 0; i < propertyCount; i++)
             {
-                if (ShaderUtil.GetPropertyType(shader, i) != ShaderUtil.ShaderPropertyType.TexEnv)
+                if (shader.GetPropertyType(i) != UnityEngine.Rendering.ShaderPropertyType.Texture)
                     continue;
 
-                string propName = ShaderUtil.GetPropertyName(shader, i);
+                string propName = shader.GetPropertyName(i);
                 if (!IsNormalMapPropertyName(propName))
                     continue;
 

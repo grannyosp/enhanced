@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: OutlineMask
-  m_Shader: {fileID: 4800000, guid: 4e831b9c8ac041444876eecdd08f6419, type: 3}
+  m_Shader: {fileID: 4800000, guid: 13b165a2ee17bbb40ba4f99c1bef9e93, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

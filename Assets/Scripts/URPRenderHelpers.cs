@@ -516,6 +516,44 @@ public static class URPRenderHelpers
         }
 
         ApplyCameraPostProcessingState();
+        EnsureSingleAudioListener();
+    }
+
+    public static void EnsureSingleAudioListener()
+    {
+        var listeners = UnityEngine.Object.FindObjectsByType<AudioListener>(
+            FindObjectsInactive.Exclude,
+            FindObjectsSortMode.None
+        );
+        if (listeners == null || listeners.Length <= 1)
+            return;
+
+        AudioListener keep = null;
+        var mainCam = Camera.main;
+        for (int i = 0; i < listeners.Length; i++)
+        {
+            if (listeners[i] != null && listeners[i].enabled && mainCam != null && listeners[i].gameObject == mainCam.gameObject)
+            {
+                keep = listeners[i];
+                break;
+            }
+        }
+        if (keep == null)
+        {
+            for (int i = 0; i < listeners.Length; i++)
+            {
+                if (listeners[i] != null && listeners[i].enabled)
+                {
+                    keep = listeners[i];
+                    break;
+                }
+            }
+        }
+        for (int i = 0; i < listeners.Length; i++)
+        {
+            if (listeners[i] != null && listeners[i] != keep && listeners[i].enabled)
+                listeners[i].enabled = false;
+        }
     }
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]

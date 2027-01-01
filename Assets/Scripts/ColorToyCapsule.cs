@@ -17,60 +17,6 @@ public class ColorToyCapsule : MonoBehaviour
 		public string[] items;
 	}
 
-	[CompilerGenerated]
-	private sealed class _003CTimerToyCapsule_003Ed__57 : IEnumerator<object>, IEnumerator, IDisposable
-	{
-		private int _003C_003E1__state;
-
-		private object _003C_003E2__current;
-
-		public ColorToyCapsule _003C_003E4__this;
-
-		object IEnumerator<object>.Current
-		{
-			[DebuggerHidden]
-			get
-			{
-				return null;
-			}
-		}
-
-		object IEnumerator.Current
-		{
-			[DebuggerHidden]
-			get
-			{
-				return null;
-			}
-		}
-
-		[DebuggerHidden]
-		public _003CTimerToyCapsule_003Ed__57(int _003C_003E1__state)
-		{
-		}
-
-		[DebuggerHidden]
-		void IDisposable.Dispose()
-		{
-		}
-
-		private bool MoveNext()
-		{
-			return false;
-		}
-
-		bool IEnumerator.MoveNext()
-		{
-			//ILSpy generated this explicit interface implementation from .override directive in MoveNext
-			return this.MoveNext();
-		}
-
-		[DebuggerHidden]
-		void IEnumerator.Reset()
-		{
-		}
-	}
-
 	public GameObject TextNotEnough;
 
 	public Animation AnimatedToyCapsule;
@@ -207,7 +153,6 @@ public class ColorToyCapsule : MonoBehaviour
 		return null;
 	}
 
-	[IteratorStateMachine(typeof(_003CTimerToyCapsule_003Ed__57))]
 	private IEnumerator TimerToyCapsule()
 	{
 		return null;

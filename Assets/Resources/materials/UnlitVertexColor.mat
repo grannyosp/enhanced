@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: UnlitVertexColor
-  m_Shader: {fileID: 4800000, guid: ce17c49db5e8088449f0ee6d02fcd65a, type: 3}
+  m_Shader: {fileID: 4800000, guid: 1c57bc477daa9c3428c1f4e4ad2f72d6, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

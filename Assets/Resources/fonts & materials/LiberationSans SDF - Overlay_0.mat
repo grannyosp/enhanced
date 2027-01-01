@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: LiberationSans SDF - Overlay
-  m_Shader: {fileID: 4800000, guid: bec9ad38c29d8a347a9d675e7aae1b14, type: 3}
+  m_Shader: {fileID: 4800000, guid: c176385acf35d8849b148495a087f001, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

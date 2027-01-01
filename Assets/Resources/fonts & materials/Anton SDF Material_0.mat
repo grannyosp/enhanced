@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Anton SDF Material
-  m_Shader: {fileID: 4800000, guid: 278c985971edf114b856b7602443a5b5, type: 3}
+  m_Shader: {fileID: 4800000, guid: f33de539cb61730488133c5f61c4871d, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []

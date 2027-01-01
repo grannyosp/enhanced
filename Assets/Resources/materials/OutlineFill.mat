@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: OutlineFill
-  m_Shader: {fileID: 4800000, guid: 9e9ed243c9d62014d816b27e2658a986, type: 3}
+  m_Shader: {fileID: 4800000, guid: c6f12b03cd369974789c1ab652d96103, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
